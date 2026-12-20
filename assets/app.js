@@ -207,7 +207,7 @@ function buildFontList(sel){
   const rows=[['','الخط الافتراضي (نسخ + كوفي)']].concat(FONTS.map(f=>[f,f]));
   box.innerHTML=rows.map(([v,label])=>
     '<div class="fontopt'+(cur===v?' sel':'')+'" data-f="'+v+'"><div class="nm">'+label+'</div>'+
-    '<div class="pv"'+(v?' style="font-family:\''+v+'\',serif"':'')+'>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ — بيان الإسلام</div></div>').join('');
+    '<div class="pv"'+(v?' style="font-family:\''+v+'\',serif"':'')+'>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ — قناة الشيخ هشام صدقي الأبراشي</div></div>').join('');
   box.querySelectorAll('.fontopt').forEach(el=>el.onclick=()=>{
     const f=el.getAttribute('data-f'); LS.set('font',f); applyFontFamily();
     $$('.fontopt').forEach(x=>{ if(x.getAttribute('data-f')===f) x.classList.add('sel'); else x.classList.remove('sel'); });
@@ -392,7 +392,7 @@ function download(name, text, type){
 }
 async function exportExcerptsTxt(){
   const list=excerpts(); const T=await loadTitles();
-  let out='مقتطفات محفوظة — بيان الإسلام للرد على الافتراءات والشبهات\n\n';
+  let out='مقتطفات محفوظة — قناة الشيخ هشام صدقي الأبراشي\n\n';
   list.forEach((e,i)=>{ out+=(i+1)+') '+e.text+'\n   — '+e.title+'\n   '+window.SITE_BASE+'articles/'+e.id+'.html\n\n'; });
   if(!list.length) out+='(لا توجد مقتطفات)\n';
   download('bayan-excerpts.txt', out);
@@ -433,7 +433,7 @@ function initPrint(){
     var src=document.querySelector('.srclink a');
     var d=new Date();
     var date=d.toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'});
-    f.innerHTML='<div>'+(src?('المصدر: '+src.getAttribute('href')):'')+'</div><div style="margin-top:1mm">بيان الإسلام للرد على الافتراءات والشبهات — طُبع في '+date+'</div>';
+    f.innerHTML='<div>'+(src?('المصدر: '+src.getAttribute('href')):'')+'</div><div style="margin-top:1mm">قناة الشيخ هشام صدقي الأبراشي — طُبع في '+date+'</div>';
     var art2=document.querySelector('article.article');
     if(art2) art2.appendChild(f); else document.body.appendChild(f);
   };
