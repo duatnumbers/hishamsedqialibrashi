@@ -33,6 +33,8 @@
 .vfacade .play svg{width:30px;height:30px;fill:#fff}
 .watchlink{display:block;text-align:center;font-weight:700;color:var(--brand);margin:6px 0 18px;font-size:16px}
 .artmeta .spkbadge{vertical-align:middle}
+.quote{background:#f7f5ef;border-inline-start:3px solid #b9b2a0;border-radius:8px;padding:8px 12px;margin:10px 0;color:#4a463c}
+html[data-theme=dark] .quote{background:#242420;color:#ddd8c9}
 .notice{background:#fff7e6;border:1px solid #f0d9a8;border-radius:12px;padding:12px 14px;color:#7a5c1e;margin:14px 0}
 .legend{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
 .legend .item{display:flex;align-items:center;gap:8px;font-size:14px}
@@ -52,7 +54,7 @@ html[data-theme=dark] .ayah{background:#16302a;color:#e8f2ee}html[data-theme=dar
 <path d="M52 18c-6-3-12-3-18 1v28c6-4 12-4 18-1V18z" fill="#fdfaf2"/>
 <path d="M32 19v28" stroke="#b08326" stroke-width="2.4"/>
 <path d="M17 26h10M17 32h10M37 26h10M37 32h10" stroke="#0f5c4d" stroke-width="1.6" opacity=".55" stroke-linecap="round"/>
-</svg><span>قناة الشيخ هشام صدقي الأبراشي<small>تفريغ كامل للدروس والمحاضرات</small></span></a>
+</svg><span>قناة الشيخ هشام صدقي الأبراشي<small>فهرس كامل للدروس والمحاضرات</small></span></a>
   <div class="spacer"></div>
   <form class="searchbox" style="max-width:260px;margin:0" role="search" onsubmit="event.preventDefault();location.href='../search.html?q='+encodeURIComponent(this.q.value)">
     <input id="hq" name="q" type="search" placeholder="ابحث في الموسوعة…" aria-label="بحث" style="height:40px;font-size:15px">
@@ -82,11 +84,18 @@ html[data-theme=dark] .ayah{background:#16302a;color:#e8f2ee}html[data-theme=dar
       <div class="ph-crumb">العقيدة وأصول دين الأنبياء · التوحيد والشرك</div>
       <div class="ph-title">هشام صدقي الابراشي-إفريقيا-قراءة القرآن على الوثنيين.2</div>
     </div>
-    <div class="artmeta"><span class="tag">التوحيد والشرك</span><span>العقيدة وأصول دين الأنبياء</span><span>·</span><span>4:43</span><span>·</span><span>٣٦ مشاهدة</span><span>·</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span></div>
+    <div class="artmeta"><span class="tag">التوحيد والشرك</span><span>العقيدة وأصول دين الأنبياء</span><span>·</span><span>4:43</span><span>·</span><span>٣٦ مشاهدة</span><span>·</span><span class="spkbadge sp-lc">لقاء / حوار</span></div>
     <div class="videobox" id="vb"><div class="vfacade" id="vf" data-id="uXvUCL40h7M" style="background-image:url('https://i.ytimg.com/vi/uXvUCL40h7M/hqdefault.jpg')" role="button" tabindex="0" aria-label="تشغيل الفيديو"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
     <a class="watchlink" href="https://www.youtube.com/watch?v=uXvUCL40h7M" target="_blank" rel="noopener">اضغط هنا لمشاهدة الفيديو الأصلي</a>
     <div id="content">
-<div class="notice">تفريغ هذا المقطع قيد الإعداد، وسيظهر هنا كاملًا فور الانتهاء منه. يمكنك الآن مشاهدة الفيديو الأصلي من الرابط أعلاه.</div></div>
+<div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ</span><span class="spkbadge sp-ot">رجل</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
+<p>⟦رَّحْمَٰنِ الرَّحِيمِ * تِلْكَ آيَاتُ الْكِتَابِ وَالَّذِينَ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ الْحَقُّ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ * اللَّهُ الَّذِي رَفَعَ السَّمَاوَاتِ بِغَيْرِ عَمَدٍ تَرَوْنَهَا ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ كُلٌّ يَجْرِي لِأَجَلٍ مُّسَمًّى يُدَبِّرُ الْأَمْرَ يُفَصِّلُ الْآيَاتِ لَعَلَّكُم بِلِقَاءِ رَبِّكُمْ تُوقِنُونَ * وَهُوَ الَّذِي مَدَّ الْأَرْضَ وَجَعَلَ فِيهَا رَوَاسِيَ وَأَنْهَارًا ۖ وَمِن كُلِّ الثَّمَرَاتِ جَعَلَ فِيهَا زَوْجَيْنِ اثْنَيْنِ ۖ يُغْشِي اللَّيْلَ النَّهَارَ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ * وَفِي الْأَرْضِ قِطَعٌ مُّتَجَاوِرَاتٌ وَجَنَّاتٌ مِّنْ أَعْنَابٍ وَزَرْعٍ وَنَخِيلٍ صِنْوَانٍ وَغَيْرِ صِنْوَانٍ يُسْقَىٰ بِمَاءٍ وَاحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِي الْأُكُلِ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَعْقِلُونَ * وَإِن تَعْجَبْ فَعَجَبٌ قَوْلُهُمْ أَإِذَا كُنَّا تُرَابًا أَإِنَّا لَفِي خَلْقٍ جَدِيدٍ ۗ أُولَٰئِكَ الَّذِينَ كَفَرُوا بِرَبِّهِمْ ۖ وَأُولَٰئِكَ الْأَغْلَالُ فِي أَعْنَاقِهِمْ ۖ وَأُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ * وَيَسْتَعْجِلُونَكَ بِالسَّيِّئَةِ قَبْلَ الْحَسَنَةِ وَقَدْ خَلَتْ مِن قَبْلِهِمُ الْمَثُلَاتِ ۗ وَإِنَّ رَبَّكَ لَذُو مَغْفِرَةٍ لِلنَّاسِ عَلَىٰ ظُلْمِهِمْ ۖ وَإِنَّ رَبَّكَ لَشَدِيدُ الْعِقَابِ * وَيَقُولُ الَّذِينَ كَفَرُوا لَوْلَا أُنزِلَ عَلَيْهِ آيَةٌ مِّن رَّبِّهِ ۗ إِنَّمَا أَنتَ مُنذِرٌ وَلِكُلِّ قَوْمٍ هَادٍ * اللَّهُ يَعْلَمُ مَا تَحْمِلُ كُلُّ أُنثَىٰ وَمَا تَغِيضُ الْأَرْحَامُ وَمَا تَزْدَادُ ۖ وَكُلُّ شَيْءٍ عِندَهُ بِمِقْدَارٍ * عَالِمُ الْغَيْبِ وَالشَّهَادَةِ الْكَبِيرُ الْمُتَعَالِ * سَوَاءٌ مِّنكم مَّنْ أَسَرَّ الْقَوْلَ وَمَن جَهَرَ بِهِ وَمَنْ هُوَ مُسْتَخْفٍ بِاللَّيْلِ وَسَارِبٌ بِالنَّهَارِ * لَهُ مُعَقِّبَاتٌ مِّن بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ مِنْ أَمْرِ اللَّهِ ۗ إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ ۗ وَإِذَا أَرَادَ اللَّهُ بِقَوْمٍ سُوءًا فَلَا مَرَدَّ لَهُ ۚ وَمَا لَهُم مِّن دُونِهِ مِنْ وَالٍ﴾ [آية: الرعد: 2-11]</p>
+<p>هذا شيء من كلام الله عز وجل في سورة الرعد.</p>
+<p>ثم إنني اريد أن أقول شيئاً: ليس الأمر سينتهي عند الموت في دين الأنبياء لا، بل الأمر سيبدأ بعد الموت.</p>
+<p>سنبعث، بعد أن نموت سنبعث، كل الناس يقومون من مقابرهم، يقومون في يوم يسمى يوم القيامة.</p>
+<p>هذا اليوم الله سيحيي الناس ليحاسبهم.</p>
+<div class="spkline"><span class="spkbadge sp-ot">رجل</span></div>
+<p>[غير مسموع]</p></div></div>
   </article>
 <div class="prevnext"><a class="prev" href="lgCbjU-NZxw.html"><span>السابق</span><b>هشام صدقي الابراشي- رحلة أفريقيا-تعريف الوثنيين بالقرآن العظيم.2</b></a><a class="next" href="E4sJHeFGp8I.html"><span>التالي</span><b>هشام صدقي الابراشي -رحلة إفريقيا -أمنيات أمير القرية حديثة الإسلام .</b></a></div><div class="srclink">المقطع الأصلي على يوتيوب: <a href="https://www.youtube.com/watch?v=uXvUCL40h7M" target="_blank" rel="noopener">uXvUCL40h7M</a></div></main>
 <div class="autobar" id="autobar"><span class="lbl">التقليب التلقائي</span><button class="iconbtn" onclick="toggleAuto()" type="button">إيقاف</button><input id="speed" type="range" min="1" max="10" step="1" aria-label="سرعة التقليب"><span class="lbl">السرعة</span></div><script>
@@ -95,8 +104,8 @@ function play(){var id=f.getAttribute('data-id');var b=document.getElementById('
 b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="مشغل الفيديو" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>';}
 f.addEventListener('click',play);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});})();
 </script><footer class="site"><div class="wrap">
-  <p>قناة الشيخ هشام صدقي الأبراشي — تفريغ كامل للدروس والمحاضرات.</p>
-  <p style="font-size:12px;opacity:.8">كل مادة في الموقع مفرّغة من فيديوهات القناة على يوتيوب، والرابط الأصلي لكل مقطع موجود في صفحته.</p>
+  <p>قناة الشيخ هشام صدقي الأبراشي — فهرس كامل للدروس والمحاضرات.</p>
+  <p style="font-size:12px;opacity:.8">فهرس القناة: ٩٥٦ مادة · المفرّغ حتى الآن: ٧٣٧ مادة (التفريغ شغال على دفعات) · رابط كل مقطع الأصلي في صفحته.</p>
 </div></footer><div class="modal" id="settingsModal" role="dialog" aria-modal="true" aria-label="الإعدادات">
   <div class="sheet">
     <button class="close" type="button" id="closeSettings" aria-label="إغلاق">×</button>
