@@ -1,5 +1,5 @@
 
-const VERSION='bayan-v7';
+const VERSION='hs-v8';
 const SHELL=[ './','./index.html','./search.html','./favorites.html','./assets/style.css','./assets/app.js','./data/titles.json','./offline.html','./manifest.webmanifest' ];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()).catch(()=>self.skipWaiting()));

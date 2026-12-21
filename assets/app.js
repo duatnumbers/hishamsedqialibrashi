@@ -395,12 +395,12 @@ async function exportExcerptsTxt(){
   let out='مقتطفات محفوظة — قناة الشيخ هشام صدقي الأبراشي\n\n';
   list.forEach((e,i)=>{ out+=(i+1)+') '+e.text+'\n   — '+e.title+'\n   '+window.SITE_BASE+'articles/'+e.id+'.html\n\n'; });
   if(!list.length) out+='(لا توجد مقتطفات)\n';
-  download('bayan-excerpts.txt', out);
+  download('hisham-excerpts.txt', out);
   toast('تم تنزيل الملف النصي');
 }
 function exportBackup(){
   const data={v:1,at:new Date().toISOString(),favs:favs(),excerpts:excerpts(),pos:LS.get('pos',null),hist:hist(),font:LS.get('font',''),fs:LS.get('fs',3),theme:LS.get('theme','light'),speed:LS.get('speed',3)};
-  download('bayan-backup-'+new Date().toISOString().slice(0,10)+'.json', JSON.stringify(data,null,1), 'application/json');
+  download('hisham-backup-'+new Date().toISOString().slice(0,10)+'.json', JSON.stringify(data,null,1), 'application/json');
   toast('تم تنزيل النسخة الاحتياطية');
 }
 function importBackup(file){
