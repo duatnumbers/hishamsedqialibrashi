@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -131,7 +131,11 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>قالوا لولا أنزل عليه ملكا يعني هم يقولون: آه، نحن نستعبد ونؤمن بالله إذا أنزل الله عز وجل ملكا لنا إذا كان كذلك، نصطد نصطد لكن بشر بشر، يستبعد أن يكون بشر نبيا.</p>
 <p>فهو قالوا لولا أنزل عليه ملكا الله أجاب بجوابين عقليين منطقيين هما من أجمل الإجابات والردود في هذا الشأن.</p>
 <p>شوف شوف كلمة أو كلمتان أو آية واحدة فيها محض محض لشبهة ملايين، إن لم يكن مليارات لبني آدم الذين ردوا النبوة بسبب بشرية الأنبياء. انتبه معي إلى هذين الردين.</p>
-<p>قال تبارك وتعالى: <div class="ayah"><span class="atext">﴿ وَقَالُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ مَلَكٌۭ ۖ وَلَوْ أَنزَلْنَا مَلَكًۭا لَّقُضِىَ ٱلْأَمْرُ ثُمَّ لَا يُنظَرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨]</span></div> هذا الجواب الأول، الجواب الثاني: <div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div> ما معناها؟ إجابتان.</p>
+<p>قال تبارك وتعالى:</p>
+<div class="ayah"><span class="atext">﴿ وَقَالُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ مَلَكٌۭ ۖ وَلَوْ أَنزَلْنَا مَلَكًۭا لَّقُضِىَ ٱلْأَمْرُ ثُمَّ لَا يُنظَرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨]</span></div>
+<p>هذا الجواب الأول، الجواب الثاني:</p>
+<div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div>
+<p>ما معناها؟ إجابتان.</p>
 <p>الجواب الأول الأول: لو أنزلنا ملكا لقضي الأمر ما معناها؟ يعني لنفترض أننا سننزل إليكم ملكا كما زعمتم وككما قلتم، سننزل ملكا.</p>
 <p>لو أنزلنا ملكا من السماء هل يبقى للإيمان بالغيب مدخل؟ بمعنى لو أننا رأينا الملائكة، هل سيبقى هناك كافر في العالم؟ لا، كل الناس يسلمون.</p>
 <p>لو أننا رأينا الله تبارك وتعالى، هل سيبقى كافر؟ لا، لو أننا رأينا عذاب القبر، لو أن الناس رأوا عذاب القبر هل سيكون هناك كافرون؟ لا يكونون.</p>
@@ -142,11 +146,15 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>لو كل الناس أسلموا هل هناك حكمة لبقاء الدنيا؟ لا يوجد. لو كل الناس كفروا هل هناك حكمة؟ لذلك من علامات قيام الساعة أن يندرس دين الأنبياء ويندثر ويفتح الناس القرآن فلا يجدون كلام الله.</p>
 <p>تعرفون من علامات الساعة أن كلام الله يرفع، يفتح الإنسان المصحف لا يجد كلام الله، ما في مصحف، ما في قرآن، يبحث في صدره عن الآيات التي لا يحفظها فلا يجد قرآنا.</p>
 <p>فلا تقوم الساعة إلا على شرار الخلق، فلما يندرس دين الأنبياء ولا يوجد توحيد ليس هناك حكمة في وجود العالم، يأذن الله عز وجل بخراب العالم والسموات وتقوم القيامة.</p>
-<p>فلو نزل ملك هل سيبقى حكمة حكمة؟ كل الناس سيؤمنون، هذا معنى قولي الله عز وجل: <div class="ayah"><span class="atext">﴿ وَقَالُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ مَلَكٌۭ ۖ وَلَوْ أَنزَلْنَا مَلَكًۭا لَّقُضِىَ ٱلْأَمْرُ ثُمَّ لَا يُنظَرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨]</span></div> قضي الأمر يعني ما معنى قضي الأمر؟ قامت القيامة.</p>
+<p>فلو نزل ملك هل سيبقى حكمة حكمة؟ كل الناس سيؤمنون، هذا معنى قولي الله عز وجل:</p>
+<div class="ayah"><span class="atext">﴿ وَقَالُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ مَلَكٌۭ ۖ وَلَوْ أَنزَلْنَا مَلَكًۭا لَّقُضِىَ ٱلْأَمْرُ ثُمَّ لَا يُنظَرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨]</span></div>
+<p>قضي الأمر يعني ما معنى قضي الأمر؟ قامت القيامة.</p>
 <p>نده هذه الدنيا، ثم لا ينظرون يعني لا نمهلهم في الحياة، هذا الجواب الذي استوعبتم استوعبتموه؟ نعم. هذا الجواب الأول عما عماذا؟</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>عن سؤال هل سؤال عن رسول آه نعم، عن شبهة كون النبي بشرا، ولماذا لا يكون ملكا؟ هذا الجواب الأول. الجواب الأول أننا لو أنزلنا ملكا لقضي الأمر، ما يبقى كفار، إذن لا حكمة في بقاء العالم ولا حكمة في إرسال الأنبياء.</p>
-<p>الجواب الثاني أيها الإخوان: <div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div> ما معنى هذه الآية الكريمة؟</p>
+<p>الجواب الثاني أيها الإخوان:</p>
+<div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div>
+<p>ما معنى هذه الآية الكريمة؟</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>الله يقول سأُنزل لكم ملكا، كما طرحتم طرحتم، لكن هذا الملك ضخم البنية. جبريل عليه السلام له كم جناح؟ كما في حديث عايشة، في أول صحيح مسلم، في حديث فضيل الواحد كم؟ سبعمائة كم؟ أقل من ذلك، ستمائة، جبريل عليه السلام، كما أخبر نبينا صلى الله عليه وسلم له ستمائة جناح.</p>
 <p>طيب الجناح الواحد كم مساحته؟ الجناح الواحد الواحد قال نبينا صلى الله عليه وسلم: كل جناح يسد الأفق، يسد كبد الأفق، تنظر يمينا تجد الجناح، يسار، فضل الجناح، أمامك، خلفك.</p>
@@ -158,7 +166,8 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>سنخلط هناك، لو جعلناه ملكا، لقلنا لولا أنزل لنا ملكا. لولا كان بيننا ملك؟ لو جعلناه ملكا، فاستطعنا أن نرى [غير مسموع] فكان لا بد من إرسال الملك على هذا النوع.</p>
 <p>فما الفرق بين ملك على هذا النوع، وأن يرسل البشر؟ هو أن من النبي، ولو جعلناه ملكا، لجعلناه رجلا، وللبسنا عليه نفس الأفكار نفسها، والاعتراض نفسه، والشبهة نفسها.</p>
-<p>فسيظل الأمر هكذا، إذا أرسلنا ملكا، فسنعجله رجلا، ولو جعلناه رجلا، سيقولون أرسل ملكا، فنحن نرسل ملكا، ونجعله رجلا، فيقولون أرسل ملكا، ننرسل ملكا، ونجعله رجلا، فيقولون أرسل ملكا، ننرسل ملكا، ونجعله رجلا، هذا معنى قوله: <div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div>.</p>
+<p>فسيظل الأمر هكذا، إذا أرسلنا ملكا، فسنعجله رجلا، ولو جعلناه رجلا، سيقولون أرسل ملكا، فنحن نرسل ملكا، ونجعله رجلا، فيقولون أرسل ملكا، ننرسل ملكا، ونجعله رجلا، فيقولون أرسل ملكا، ننرسل ملكا، ونجعله رجلا، هذا معنى قوله:</p>
+<div class="ayah"><span class="atext">﴿ وَلَوْ جَعَلْنَٰهُ مَلَكًۭا لَّجَعَلْنَٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٩]</span></div>
 <p>فهذا الجواب الثاني أنه لا يمكن أصل ملك على حقيقته، فانظر إلى هذه الآية على أضعف فيها الرد العقلي والحجة المنطقية على على وجوب أن يكون النبي بشرا بشرا.</p>
 <p>فنرجع إلى الأصل الثاني وهو إثبات النبوة، إثبات النبوة هذا الأصل الثاني من أصول دعوة الأنبياء وأصول الرسل، أن هناك أنبياء وهم النموذج الأمثل للبشرية، وهم الذين ينبغي علينا أن نطيعهم، وهم أعرف الناس بالله تبارك وتعالى.</p></div></div>
   </article>

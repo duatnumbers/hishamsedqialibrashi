@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -147,23 +147,27 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>هذا هو الذي يجب علينا أن نبدأ به.</p>
 <p>أنا سأقف أكلم جمهورًا من البوذيين، سأكلمهم عن العبادة، نحن لابد أن نعبد الله وحده، ولا نشرك به شيئًا.</p>
 <p>حتى ولو عبدنا الله، ولو عبدنا معه غيره، فإن الله لا يقبل هذا أيضًا، لابد من ترك كل الأنداد، وترك كل التعلق، ويبقى الله عز وجل وحده في صدورنا نعبده، مع اتباع الرسل والأنبياء.</p>
-<p>فلما بعث هود عليه السلام إلى قومه، قال، قال الله عز وجل <div class="ayah"><span class="atext">﴿ ۞ وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًۭا ۗ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ ۚ أَفَلَا تَتَّقُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ٦٥]</span></div>.</p>
+<p>فلما بعث هود عليه السلام إلى قومه، قال، قال الله عز وجل</p>
+<div class="ayah"><span class="atext">﴿ ۞ وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًۭا ۗ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ ۚ أَفَلَا تَتَّقُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ٦٥]</span></div>
 <p>لما أرسل شعيب إلى قومه، وإلى مدين أخاهم شعيبًا، قال يا قوم اعبدوا الله ما لكم من إله غيره.</p>
 <p>لما أرسل صالح إلى ثمود، وإلى ثمود أخاهم صالحًا، قال يا قوم اعبدوا الله ما لكم من إله غيره.</p>
-<p>وقال الله عز وجل <div class="ayah"><span class="atext">﴿ وَلَقَدْ بَعَثْنَا فِى كُلِّ أُمَّةٍۢ رَّسُولًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱجْتَنِبُوا۟ ٱلطَّٰغُوتَ ۖ فَمِنْهُم مَّنْ هَدَى ٱللَّهُ وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ ٱلضَّلَٰلَةُ ۚ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ ﴾</span><span class="aref">[النَّحۡلِ: ٣٦]</span></div>.</p>
+<p>وقال الله عز وجل</p>
+<div class="ayah"><span class="atext">﴿ وَلَقَدْ بَعَثْنَا فِى كُلِّ أُمَّةٍۢ رَّسُولًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱجْتَنِبُوا۟ ٱلطَّٰغُوتَ ۖ فَمِنْهُم مَّنْ هَدَى ٱللَّهُ وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ ٱلضَّلَٰلَةُ ۚ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ ﴾</span><span class="aref">[النَّحۡلِ: ٣٦]</span></div>
 <p>فأول ما نبدأ به مع الكفار أن ندعوهم إلى عبادة الله وحده لا شريك له.</p>
 <p>أما جمال الإسلام وحرية المرأة وحرية الناس والإسلام بريء من الإرهاب، كل هذه جزئيات مهمة، لكن لا نقدمها للكفار على أنها هي الإسلام، لا، الإسلام أن نعبد الله وحده.</p>
 <p>نتخلى عن كل الأنداد والأصنام والفلسفات والكفريات والشركيات والعقائد الباطلة التي تلقفناها عن أجدادنا وورثناها جيلًا عن جيل، ونعبد الله وحده ونتبع الأنبياء.</p>
 <p>هذا هو المطلوب من كل داعية أن يقدمه للناس، لا تشغل نفسك بغير هذه الأصول التي جاء بها الرسل والأنبياء.</p>
-<p>إبراهيم عليه السلام لما دعا أباه، قال يا أبت الإسلام جميل وتعالى، لا، <div class="ayah"><span class="atext">﴿ إِذْ قَالَ لِأَبِيهِ يَٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًۭٔا ﴾</span><span class="aref">[مَرۡيَمَ: ٤٢]</span></div>.</p>
+<p>إبراهيم عليه السلام لما دعا أباه، قال يا أبت الإسلام جميل وتعالى، لا،</p>
+<div class="ayah"><span class="atext">﴿ إِذْ قَالَ لِأَبِيهِ يَٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًۭٔا ﴾</span><span class="aref">[مَرۡيَمَ: ٤٢]</span></div>
 <p>أنتم هنا في مجتمع شبيه جدًا بمجتمع إبراهيم، الأصنام تعبد في كل طريق، الأصنام تعبد في كل زاوية من هذا البلد، فأنت كإبراهيم في هذا المجتمع، فماذا أنت صانع؟</p>
 <p>اسلك مسلك إبراهيم عليه السلام، يا أبت لم تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئًا، يا أبت لا تعبد الشيطان، هكذا تكلمهم، أنتم تعبدون شياطين، لماذا تعبدون صنمًا لا يبصر ولا يسمع؟</p>
 <p>بوذا مات، لا يشعر بشيء، حتى لو وصل إلى النيرفانا، فهو لا يشعر بنا، ليس معنا، وصل إلى النيرفانا وانتقل إلى الانطفاء، وقد انطفأ بوذا وانتهى أمره، بوذا ليس معنا، فلماذا نتقرب إليه؟</p>
 <p>ابدأ معهم بكسر هذا الطاغوت الذي هم متعلقون به، كما فعل إبراهيم عليه السلام.</p>
 <p>وانظر إلى إبراهيم لما خاطب عباد الأصنام السماوية الذين يعبدون الأفلاك، أيضًا إبراهيم يريد أن يعبدهم لله عز وجل.</p>
 <p>فخوفوه بآلهتهم، قالوا أنت تقول كلامًا سيؤدي بك إلى الخسران، آلهتنا ستضرك، قال ولا أخاف ما تشركون به إلا أن يشاء ربي شيئًا، وسع ربي كل شيء علمًا.</p>
-<div class="ayah"><span class="atext">﴿ ٱلَّذِينَ ءَامَنُوا۟ وَلَمْ يَلْبِسُوٓا۟ إِيمَٰنَهُم بِظُلْمٍ أُو۟لَٰٓئِكَ لَهُمُ ٱلْأَمْنُ وَهُم مُّهْتَدُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٢]</span></div>.
-<p>في نهاية المناظرة ماذا قال الله عن إبراهيم <div class="quote">«وَتِلْكَ حُجَّتُنَا آتَيْنَاهَا إِبْرَاهِيمَ عَلَىٰ قَوْمِهِ»</div>.</p>
+<div class="ayah"><span class="atext">﴿ ٱلَّذِينَ ءَامَنُوا۟ وَلَمْ يَلْبِسُوٓا۟ إِيمَٰنَهُم بِظُلْمٍ أُو۟لَٰٓئِكَ لَهُمُ ٱلْأَمْنُ وَهُم مُّهْتَدُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٢]</span></div>
+<p>في نهاية المناظرة ماذا قال الله عن إبراهيم</p>
+<div class="quote">«وَتِلْكَ حُجَّتُنَا آتَيْنَاهَا إِبْرَاهِيمَ عَلَىٰ قَوْمِهِ»</div>
 <p>فالحجة التي تحتاجها أنت هنا، إثبات التوحيد، إثبات أن لهذا الكون إلهًا لابد أن يعبد وحده عن طريق الرسل والأنبياء، لا عن طريق التأمل، لا عن طريق الحدس النفساني الشيطاني، لا عن طريق المنامات، لابد أن يعبد الله عن طريق شرع معصوم وهو الوحي والقرآن الكريم.</p>
 <p>هذا هو الذي مطلوب منا، لا نشغل الكافر بجزئيات لا تنتهي.</p>
 <p>بارك الله فيكم جميعًا.</p></div></div>

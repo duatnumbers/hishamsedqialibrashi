@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -122,7 +122,8 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
     <a class="watchlink" href="https://www.youtube.com/watch?v=Dvn8AP0M1tc" target="_blank" rel="noopener">اضغط هنا لمشاهدة الفيديو الأصلي</a>
     <div id="content">
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ</span><span class="spkbadge sp-ot">المحاور</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
-<div class="ayah"><span class="atext">﴿ قَالُوا۟ سُبْحَٰنَكَ أَنتَ وَلِيُّنَا مِن دُونِهِم ۖ بَلْ كَانُوا۟ يَعْبُدُونَ ٱلْجِنَّ ۖ أَكْثَرُهُم بِهِم مُّؤْمِنُونَ ﴾</span><span class="aref">[سَبَإٍ: ٤١]</span></div>. الشيطان والجن يعني لا يمل من ابتداع وابتكار والتفنن في إضلال بني آدم حتى يأخذ بتلابيبه إلى الشرك والوثنية.
+<div class="ayah"><span class="atext">﴿ قَالُوا۟ سُبْحَٰنَكَ أَنتَ وَلِيُّنَا مِن دُونِهِم ۖ بَلْ كَانُوا۟ يَعْبُدُونَ ٱلْجِنَّ ۖ أَكْثَرُهُم بِهِم مُّؤْمِنُونَ ﴾</span><span class="aref">[سَبَإٍ: ٤١]</span></div>
+<p>. الشيطان والجن يعني لا يمل من ابتداع وابتكار والتفنن في إضلال بني آدم حتى يأخذ بتلابيبه إلى الشرك والوثنية.</p>
 <p>ومن رحمة الله أن الله أرسل رسلاً وأنبياء إلى الناس حتى لا ينساقوا خلف هذا الجن الذي يضلهم ليسكنهم نار جهنم بعد موتهم. الجن المعبود أو الكيانات المتألهة لا يبالي بشيء، لا يبالي بشكل الصنم أو شكل الوثن أو مادته، لا يبالي بهذا.</p>
 <p>إنما هو يبحث عن المادة المتوفرة في كل بيئة من هذه البيئات، ويأمر الناس والمطيعين له والسدنة وعابديه أن يتخذوا محلاً له من هذه المادة. بمعنى حينما نذهب نحن إلى القرى التي في الغابات، ما الشيء المتوفر في هذه المناطق؟ الأشجار.</p>
 <p>فلذلك تجد كل الأوثان التي في مناطق الغابات كلها عبارة عن أشجار. إذا نزلت إلى الجنوب حيث البحر والمحيط الأطلنطي في الجنوب، ستجد أن شكل الأصنام يتغير ليكون صدف، ليكون أواني جوز الهند لاشتهاره في هذه المناطق.</p>
@@ -146,9 +147,15 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>طيب من الناحية السيكولوجية يعني لماذا يحتاج الجن إلى هذه الكيانات التي يسكن فيها؟ يعني لماذا يحتاج إلى الوسيط، المسكن الوظيفي كما سميتموه في كتابكم؟</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>القلب الوثني لا يتصور عبادة إله لا يراه، تمام؟ هذه سيكولوجية الوثني، أنه لا يتصور أن يعبد الله عز وجل أو أن يعبد يعني إلهاً لا يراه، ولذلك حتى أتباع الأنبياء، قوم موسى ماذا قالوا لربهم؟</p>
-<p>قالوا <div class="ayah"><span class="atext">﴿ يَسْـَٔلُكَ أَهْلُ ٱلْكِتَٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَٰبًۭا مِّنَ ٱلسَّمَآءِ ۚ فَقَدْ سَأَلُوا۟ مُوسَىٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓا۟ أَرِنَا ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْهُمُ ٱلصَّٰعِقَةُ بِظُلْمِهِمْ ۚ ثُمَّ ٱتَّخَذُوا۟ ٱلْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَٰتُ فَعَفَوْنَا عَن ذَٰلِكَ ۚ وَءَاتَيْنَا مُوسَىٰ سُلْطَٰنًۭا مُّبِينًۭا ﴾</span><span class="aref">[النِّسَاءِ: ١٥٣]</span></div>، <div class="ayah"><span class="atext">﴿ وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْكُمُ ٱلصَّٰعِقَةُ وَأَنتُمْ تَنظُرُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٥٥]</span></div>. وهؤلاء هم بنو إسرائيل الذين كان فيهم النبوة، ليس المصريين المشركين الوثنيين الفراعنة، لا، هذا ما جرى لموسى عليه السلام لما انطلق ببني إسرائيل وذهب إلى بيت المقدس واستقر هناك.</p>
-<div class="ayah"><span class="atext">﴿ وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتَوْا۟ عَلَىٰ قَوْمٍۢ يَعْكُفُونَ عَلَىٰٓ أَصْنَامٍۢ لَّهُمْ ۚ قَالُوا۟ يَٰمُوسَى ٱجْعَل لَّنَآ إِلَٰهًۭا كَمَا لَهُمْ ءَالِهَةٌۭ ۚ قَالَ إِنَّكُمْ قَوْمٌۭ تَجْهَلُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ١٣٨]</span></div>. تخيل وهم هؤلاء هم المسلمون الذين يعرفون الأنبياء الذين كانت فيهم النبوة، ومع ذلك أصابتهم الفتنة لما وجدوا قوماً يعكفون على أصنام لهم مرئي، محسوس، مجسم، مادي.
-<p>هذا نجاسة في النفس، لا يستطيع أن يعبد الله لا يراه، ولذلك قال النبي صلى الله عليه وسلم: <div class="hadith"><span class="htext">اعْبُدِ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</span></div> [حديث]. والعجيب أيضاً أن النبي صلى الله عليه وسلم يوم فتح مكة أسلم كثير من الناس في هذا اليوم العظيم.</p>
+<p>قالوا</p>
+<div class="ayah"><span class="atext">﴿ يَسْـَٔلُكَ أَهْلُ ٱلْكِتَٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَٰبًۭا مِّنَ ٱلسَّمَآءِ ۚ فَقَدْ سَأَلُوا۟ مُوسَىٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓا۟ أَرِنَا ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْهُمُ ٱلصَّٰعِقَةُ بِظُلْمِهِمْ ۚ ثُمَّ ٱتَّخَذُوا۟ ٱلْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَٰتُ فَعَفَوْنَا عَن ذَٰلِكَ ۚ وَءَاتَيْنَا مُوسَىٰ سُلْطَٰنًۭا مُّبِينًۭا ﴾</span><span class="aref">[النِّسَاءِ: ١٥٣]</span></div>
+<div class="ayah"><span class="atext">﴿ وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْكُمُ ٱلصَّٰعِقَةُ وَأَنتُمْ تَنظُرُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٥٥]</span></div>
+<p>. وهؤلاء هم بنو إسرائيل الذين كان فيهم النبوة، ليس المصريين المشركين الوثنيين الفراعنة، لا، هذا ما جرى لموسى عليه السلام لما انطلق ببني إسرائيل وذهب إلى بيت المقدس واستقر هناك.</p>
+<div class="ayah"><span class="atext">﴿ وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتَوْا۟ عَلَىٰ قَوْمٍۢ يَعْكُفُونَ عَلَىٰٓ أَصْنَامٍۢ لَّهُمْ ۚ قَالُوا۟ يَٰمُوسَى ٱجْعَل لَّنَآ إِلَٰهًۭا كَمَا لَهُمْ ءَالِهَةٌۭ ۚ قَالَ إِنَّكُمْ قَوْمٌۭ تَجْهَلُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ١٣٨]</span></div>
+<p>. تخيل وهم هؤلاء هم المسلمون الذين يعرفون الأنبياء الذين كانت فيهم النبوة، ومع ذلك أصابتهم الفتنة لما وجدوا قوماً يعكفون على أصنام لهم مرئي، محسوس، مجسم، مادي.</p>
+<p>هذا نجاسة في النفس، لا يستطيع أن يعبد الله لا يراه، ولذلك قال النبي صلى الله عليه وسلم:</p>
+<div class="hadith"><span class="htext">اعْبُدِ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</span></div>
+<p>[حديث]. والعجيب أيضاً أن النبي صلى الله عليه وسلم يوم فتح مكة أسلم كثير من الناس في هذا اليوم العظيم.</p>
 <p>وانطلقوا بعد فتح مكة إلى الذهاب إلى هوازن كما تعرف وإلى الطائف وإلى ثقيف هذه المناطق المجاورة لمكة بالضبط. ماذا جرى؟ لما وجدوا قوماً يعلقون أسيافهم على شجرة ذات أنواط، قالوا يا رسول الله اجعل لنا ذات أنواط كما لهم ذات أنواط، لأنهم حديثو عهد بشرك.</p>
 <p>تمام؟ فالنفس ما زالت متعلقة بشيء تعبده وتراه، فأنت الآن تقول لماذا الشيطان أو الجن يحتاج إلى محطة ينطلق منها أو إلى صورة أو إلى مادة يسكن فيها؟ هو غايته أن يضل الناس.</p>
 <div class="spkline"><span class="spkbadge sp-ot">المحاور</span></div>

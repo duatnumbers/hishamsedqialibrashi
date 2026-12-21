@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -130,7 +130,8 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>يعلموهم ماذا؟ يعلموهم مراد الله ماذا يريد الله عز وجل من العباد</p>
 <p>فوظيفة الرسل كلهم أن يعلموا الناس مراد الله عز وجل</p>
 <p>ولذلك كان العلماء كان العلماء ورثة الأنبياء صحيح؟ وهذا نص كلام النبي صلى الله عليه وسلم لما قال العلماء ورثة الأنبياء</p>
-<p>ورثة الأنبياء في أي شيء في العلم أم الفلوس والأموال؟ لا بل قال النبي صلى الله عليه وسلم <div class="hadith"><span class="htext">إن العلماء لا يورثون ديناراً ولا درهماً ولكن ورثوا العلم فمن أخذه فقد أخذ بحظ وافر أو كما قال النبي صلى الله عليه وسلم</span></div></p>
+<p>ورثة الأنبياء في أي شيء في العلم أم الفلوس والأموال؟ لا بل قال النبي صلى الله عليه وسلم</p>
+<div class="hadith"><span class="htext">إن العلماء لا يورثون ديناراً ولا درهماً ولكن ورثوا العلم فمن أخذه فقد أخذ بحظ وافر أو كما قال النبي صلى الله عليه وسلم</span></div>
 <p>وتزداد الحاجة للعلم في بقاع كثر فيها الجهل وتعلمون أن العبادات تتفاوت العبادات تتفاوت على حسب حاجة الناس إليها</p>
 <p>فالصدقة في موضع تكون أفضل من الصدقة في موضع آخر مع أنها صدقة لكن إذا كانت الصدقة في مجتمع أو في بلد أو في بيئة</p>
 <p>أو في حال المسلمين في أمس الحاجة إلى هذه الأموال فالصدقة هنا مضاعفة الصدقة هنا أفضل من الصدقة في مجتمع مكتف غني ليس بحاجة ماسة إلى المال</p>
@@ -146,9 +147,13 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>لكن أن الله يصرف عنك هذه النزغات وتمفض عنك غبار الكسل وتأتي إلى مكان بعيد كهذا لا ترجو مالاً</p>
 <p>لا ترجو وظيفة لا ترجو شيئاً من حطام الدنيا وتجلس تتعلم من الصباح إلى قرابة العصر هذا من فضل الله عليك</p>
 <p>وأن الله اختارك الله عز وجل اختارك لهذا لهذه المهمة ولم يختار غيرك من الناس</p>
-<p>فلن يثبتك الله عز وجل عن هذا الجهاد قال الله عز وجل <div class="ayah"><span class="atext">﴿ ۞ وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةًۭ وَلَٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟ مَعَ ٱلْقَٰعِدِينَ ﴾</span><span class="aref">[التَّوۡبَةِ: ٤٦]</span></div> هذه الآية نزلت في الجهاد</p>
+<p>فلن يثبتك الله عز وجل عن هذا الجهاد قال الله عز وجل</p>
+<div class="ayah"><span class="atext">﴿ ۞ وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةًۭ وَلَٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟ مَعَ ٱلْقَٰعِدِينَ ﴾</span><span class="aref">[التَّوۡبَةِ: ٤٦]</span></div>
+<p>هذه الآية نزلت في الجهاد</p>
 <p>نزلت في قوم تذكروا رسول الله صلى الله عليه وسلم يذهبون للجهاد وجلسوا في بيوتهم جلسوا في بيوتهم فماذا قال الله عز وجل عنهم؟ قال لا تحزن أنهم في بيوتهم لا تحزن عليهم الله لا يريدهم ولا يريد طاعتهم ولا يريد أن يستخدامه</p>
-<p>قال <div class="ayah"><span class="atext">﴿ ولو أرادوا الخروج لأعدوا له عدة ولكن كره الله انبعاثهم ﴾</span></div> انبعاثهم هذا هو أذهاب الجهاد هل الله يكره الذهاب للجهاد؟ لا ولكنه يكرهه من المنافقينا والكسالى يكره منهم أن يجاهدوا لا يحب عبادتهم لا يحب عبادتهم ولكن كره الله انبعاثهم فماذا فعلهم؟ فثبطهم</p>
+<p>قال</p>
+<div class="ayah"><span class="atext">﴿ ولو أرادوا الخروج لأعدوا له عدة ولكن كره الله انبعاثهم ﴾</span></div>
+<p>انبعاثهم هذا هو أذهاب الجهاد هل الله يكره الذهاب للجهاد؟ لا ولكنه يكرهه من المنافقينا والكسالى يكره منهم أن يجاهدوا لا يحب عبادتهم لا يحب عبادتهم ولكن كره الله انبعاثهم فماذا فعلهم؟ فثبطهم</p>
 <p>ثبطهم يعني خلع من قلوبهم محبة الجهاد وخلع من قلوبهم الرغبة والحماس لهذه العبادة الطيبة ولكن كره الله انبعاثهم فثبطهم وقيل اقعدوا مع القاعدين</p>
 <p>فرح المخلفون بمقعدهم خلاف رسول الله وكريه هو أن يجاهدوا في سبيل الله بأموالهم وأنفسهم وقالوا لا تنفروا في الحر قل نار جهنم أحر لو كانوا يفقهون فليضحكوا قليلاً وليبكوا كثيراً ولكن كره الله انبعاثهم فثبطهم وقيل اقعدوا مع القاعدين كم من الناس الآن الجماعة قد تكون بجنبه ولا يطلب العلم آلاف من الناس ولكنه الله لم يختارك اختارك أنت وأرادك أن أن يستخدماً أنت فهذا شرف عظيم</p>
 <p>الله يصطفى من رسله من يشاء فهذا استطاع على قدرك لا تفعل عنه واحمد الله عليه أن الله اصطفاك واختارك لتكون مبلغاً عن الله ووارثاً الأنبياء</p>

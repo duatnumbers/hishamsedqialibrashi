@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -124,16 +124,22 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>هؤلاء القوم كما ذكر شيخ الإسلام رحمه الله أنهم من الصابئة المشركون المشركين.</p>
 <p>والصابئة كما تعلمون نوعان، الصابئة الحنفاء الذين عندهم آثار من آثار الرسل وعندهم علم بالمعاد والتوحيد.</p>
-<p>وهم الذين أثنى الله عز وجل عليهم في قوله <div class="ayah"><span class="atext">﴿ إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٦٢]</span></div> هؤلاء القوم لهم صلة بالأنبياء، يسمون الحنفاء، يسمون الصابئة الحنفاء.</p>
+<p>وهم الذين أثنى الله عز وجل عليهم في قوله</p>
+<div class="ayah"><span class="atext">﴿ إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٦٢]</span></div>
+<p>هؤلاء القوم لهم صلة بالأنبياء، يسمون الحنفاء، يسمون الصابئة الحنفاء.</p>
 <p>الصابئة الحنفاء موجودون إلى اليوم لكنهم كفار، لأن بعد محمد صلى الله عليه وسلم لابد أن يؤمن الناس جميعًا بنبوته.</p>
 <p>فحتى وإن أثنى الله عز وجل عليهم أيام كانوا تابعين لنبي من الأنبياء، ليس معنى ذلك أن الثناء ما زال قائمًا حتى اليوم.</p>
 <p>فهؤلاء الصابئة الحنفاء ما زالوا موجودين في مناطق من العراق وكذلك سوريا.</p>
 <p>لكن النوع الثاني من الصابئة هم الصابئة المشركون عباد الكواكب، وهم هؤلاء الذين ناظرهم إبراهيم عليه السلام.</p>
 <p>فالذين ناظرهم إبراهيم عليه السلام صابئة حران الذين يعبدون الكواكب.</p>
 <p>طيب يعبدون الكواكب كوسطاء بينهم وبين الله ككفار قريش؟ أم ينسبون لهم التدبير والخلق؟</p>
-<p>كفار قريش لم يكونوا ينسبون التدبير والخلق والإحياء والإماتة لآلهتهم، بل كانوا يعترفون أنهم يعبدون هذه الآلهة لتقربهم إلى الله عز وجل كما قال الله سبحانه وتعالى عنهم <div class="ayah"><span class="atext">﴿ أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ ﴾</span><span class="aref">[الزُّمَرِ: ٣]</span></div> وللعلم كفار العرب مذاهب شتى أيضًا، لكن هذا هو المشهور من مذهبهم، أو هؤلاء هم الجمهور من العرب الذين أرسل إليهم رسول الله صلى الله عليه وسلم، وإلا فالعرب المشركون كان فيهم دهرية وكان فيهم غير ذلك.</p>
+<p>كفار قريش لم يكونوا ينسبون التدبير والخلق والإحياء والإماتة لآلهتهم، بل كانوا يعترفون أنهم يعبدون هذه الآلهة لتقربهم إلى الله عز وجل كما قال الله سبحانه وتعالى عنهم</p>
+<div class="ayah"><span class="atext">﴿ أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ ﴾</span><span class="aref">[الزُّمَرِ: ٣]</span></div>
+<p>وللعلم كفار العرب مذاهب شتى أيضًا، لكن هذا هو المشهور من مذهبهم، أو هؤلاء هم الجمهور من العرب الذين أرسل إليهم رسول الله صلى الله عليه وسلم، وإلا فالعرب المشركون كان فيهم دهرية وكان فيهم غير ذلك.</p>
 <p>وكتاب المفصل في أديان العرب مليء بعقائد العرب، لكن خلينا الآن نفرق بين ما كان عليه جمهور العرب وما كان عليه مشركو قوم إبراهيم الذين يعبدون الكواكب.</p>
-<p>الذين يعبدون الكواكب هؤلاء وقعوا في نوعين من الشرك، الشرك في الألوهية كما هو معروف يعبدون هذه الكواكب مع الله عز وجل بدليل أن إبراهيم عليه السلام قال <div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div> فالشرك موجود فيهم، أنهم يعترفون بالله سبحانه وتعالى.</p></div></div>
+<p>الذين يعبدون الكواكب هؤلاء وقعوا في نوعين من الشرك، الشرك في الألوهية كما هو معروف يعبدون هذه الكواكب مع الله عز وجل بدليل أن إبراهيم عليه السلام قال</p>
+<div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div>
+<p>فالشرك موجود فيهم، أنهم يعترفون بالله سبحانه وتعالى.</p></div></div>
   </article>
 <div class="prevnext"><a class="prev" href="oJIpUfXcs6A.html"><span>السابق</span><b>كيف يفكر الوثني</b></a><a class="next" href="q4xgaf1Vldg.html"><span>التالي</span><b>أصل الفكرة الوثنية</b></a></div><div class="srclink">المقطع الأصلي على يوتيوب: <a href="https://www.youtube.com/watch?v=tlKABZ3yOyI" target="_blank" rel="noopener">tlKABZ3yOyI</a></div></main>
 <div class="autobar" id="autobar"><span class="lbl">التقليب التلقائي</span><button class="iconbtn" onclick="toggleAuto()" type="button">إيقاف</button><input id="speed" type="range" min="1" max="10" step="1" aria-label="سرعة التقليب"><span class="lbl">السرعة</span></div><script>

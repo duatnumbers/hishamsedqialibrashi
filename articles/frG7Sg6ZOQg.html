@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -124,15 +124,21 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>أنتم صفوة هذا العالم، ليس هناك أحد في هذا العالم معه ميراث الرسل ومعه التوحيد إلا أنتم. ليست هناك أمة في العالم تعظم رب العالمين وتقدره حق قدره إلا المسلمون، فأنتم على دين عظيم متين.</p>
 <p>والذي يهون علينا مشاق هذه الحياة ومصاعبها ولأواءها، الذي يهون علينا هذا هو أن نذكر جنات النعيم. إذا تذكرنا ما عند الله من النعم هانت علينا المصاعب، واستسهل المرء كل صعب يلاقيه وكل عظيم يكابده.</p>
-<p>إذا نظرنا إلى قول النبي صلى الله عليه وسلم لما قال: <div class="hadith"><span class="htext">يؤتى بأبأس أهل الأرض من أهل الإيمان، أبأس أهل الأرض، أفقر رجل في الدنيا، أفقر رجل يؤتى به يوم القيامة ولكنه كان مؤمنًا، فيغمس في الجنة غمسة، فقط غمسة، يوضع ثم يخرج</span><span class="href">[صحيح مسلم]</span></div></p>
+<p>إذا نظرنا إلى قول النبي صلى الله عليه وسلم لما قال:</p>
+<div class="hadith"><span class="htext">يؤتى بأبأس أهل الأرض من أهل الإيمان، أبأس أهل الأرض، أفقر رجل في الدنيا، أفقر رجل يؤتى به يوم القيامة ولكنه كان مؤمنًا، فيغمس في الجنة غمسة، فقط غمسة، يوضع ثم يخرج</span><span class="href">[صحيح مسلم]</span></div>
 <p>فهذه الغمسة يقال له: هل رأيت بؤسًا قبل ذلك قط؟ هل مر بك بؤس؟ فيقول بسبب الغمسة: لا وعزتك ما رأيت بؤسًا قط، ما أظن أنني مررت ببؤس بغمسة واحدة، فما بالك بالخلود فيها؟ فما بالك بالتمتع فيها والنظر إلى وجه الكريم فيها؟</p>
-<p>يقول النبي صلى الله عليه وسلم كما في صحيح البخاري في كتاب الرقاق، يقول: <div class="hadith"><span class="htext">لموضع، لموضع سوط أحدكم في الجنة خير من الدنيا وما فيها</span><span class="href">[صحيح البخاري]</span></div></p>
+<p>يقول النبي صلى الله عليه وسلم كما في صحيح البخاري في كتاب الرقاق، يقول:</p>
+<div class="hadith"><span class="htext">لموضع، لموضع سوط أحدكم في الجنة خير من الدنيا وما فيها</span><span class="href">[صحيح البخاري]</span></div>
 <p>تعرفون موضع السوط، السوط العصا، العصا إذا وضعت على الأرض كم تأخذ من المساحة؟ لا شيء. النبي يقول: هذه المساحة لك في الجنة خير من الدنيا وما فيها، لم يقل خير من أمريكا، من النيجر، من مصر، من أوروبا، لا، خير من الدنيا وما فيها، موضع صوت.</p>
 <p>فما بالك بالقصور التي أعدت لكم أهل الإيمان؟ قصور ونساء وأطعمة وأسقية وخمر ولبن، وفيها ما تشتهيه الأنفس وتلذ الأعين، وأعظم من ذلك رؤية الله عز وجل. يتصور المرء حالته إذا رأى الله رأي العين، ذاك الإله الذي كنا نعبده ونوحده ونسعى لمرضاته، هل يتصور المرء أن يراه رأي العين؟</p>
 <p>هذا الأمر إنما لو ملئ به قلب المرء لهانت عليه كل المصاعب، ولا أقبل على الله عز وجل عابدًا. لذلك يا أيها الإخوة دائمًا اذكروا جنات النعيم، اذكروا ما فيها أمام أولادكم ونسائكم لتسهل المصاعب. إذا مر بك بلاء اذكر جنة النعيم، والتي ليس فيها شيء من ذلك، لا كدر فيها ولا تعب فيها ولا نصب فيها، بل أهلها لا يتغوطون ولا يبصقون ولا يتبولون.</p>
-<p>عرقهم يخرج كريح المسك، عرقهم، الذين يخدمونهم كاللؤلؤ المنثور كما قال الله عز وجل: <div class="ayah"><span class="atext">﴿ <div class="hadith"><span class="htext">وَيَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًۭا مَّنثُورًۭا ﴾&lt;/span&gt;&lt;span class=&quot;aref&quot;&gt;[الإِنسَانِ: ١٩]&lt;/span&gt;&lt;/div&gt; هؤلاء الخدم، إذا رأيت الخدم كاللؤلؤ، فما بالك بالمخدوم؟ هذا أنت، إذا كان خادمك مثل اللؤلؤ، فما بالك أنت كيف يكون لونك وشكلك ومتعتك؟</p>
+<p>عرقهم يخرج كريح المسك، عرقهم، الذين يخدمونهم كاللؤلؤ المنثور كما قال الله عز وجل:</p>
+<div class="ayah"><span class="atext">﴿ <div class="hadith"><span class="htext">وَيَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًۭا مَّنثُورًۭا ﴾&lt;/span&gt;&lt;span class=&quot;aref&quot;&gt;[الإِنسَانِ: ١٩]&lt;/span&gt; هؤلاء الخدم، إذا رأيت الخدم كاللؤلؤ، فما بالك بالمخدوم؟ هذا أنت، إذا كان خادمك مثل اللؤلؤ، فما بالك أنت كيف يكون لونك وشكلك ومتعتك؟</div>
+<p></div></p>
 <p>يرى الرجل عظام مخ عظم زوجته من وراء اللحم من صفاء لونها وجمالها. يقول النبي صلى الله عليه وسلم: ۞ إن امرأة من أهل الجنة لو أطلت من السماء لأضاءت ما بين السماء والأرض</span><span class="href">[صحيح البخاري]</span></div> امرأة واحدة لو أطلت على الدنيا تكون مضيئة وتملأ الدنيا ضوءًا من جمالها، هذه امرأة واحدة.</p>
-<p>فلذائذ الجنة أكثر الله من ذكرها في القرآن الكريم، لماذا؟ لتهون مصاعب الحياة، ليهون علينا هذا الكبد الذي الذي ألصق بنا منذ ولادتنا، <div class="ayah"><span class="atext">﴿ لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ ﴾</span><span class="aref">[البَلَدِ: ٤]</span></div> لا يظنن أحد أنه سيتمتع في هذه الحياة، مهما بلغ، مهما كان عنده ملك عظيم، لن يتمتع أبدًا، ليست دار متعة، لابد أن تنغص عليه الحياة، لأن هذه الدار ليست دار مقر ومتعة، إنما يدخر كل هذا لأهل الإيمان في جنات النعيم.</p>
+<p>فلذائذ الجنة أكثر الله من ذكرها في القرآن الكريم، لماذا؟ لتهون مصاعب الحياة، ليهون علينا هذا الكبد الذي الذي ألصق بنا منذ ولادتنا،</p>
+<div class="ayah"><span class="atext">﴿ لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ ﴾</span><span class="aref">[البَلَدِ: ٤]</span></div>
+<p>لا يظنن أحد أنه سيتمتع في هذه الحياة، مهما بلغ، مهما كان عنده ملك عظيم، لن يتمتع أبدًا، ليست دار متعة، لابد أن تنغص عليه الحياة، لأن هذه الدار ليست دار مقر ومتعة، إنما يدخر كل هذا لأهل الإيمان في جنات النعيم.</p>
 <p>لا أريد الإطالة عليكم أيها الأحبة الفضلاء، أسأل الله تبارك وتعالى أن يزيدنا إيمانًا وتقوى، وأن يعلي مقامنا درجات في جنات النعيم، وأن يجمعنا كما جمعنا في هذا الجمع أن يجمعنا في جناته جنات النعيم. أسأل الله تبارك وتعالى أن يصلح قلوبنا، وأن يزيننا بزينة الإيمان والقرآن. اللهم اغفر لنا ذنوبنا، وإسرافنا في أمرنا، وثبت أقدامنا، وانصرنا على القوم الكافرين. رب آت نفوسنا تقواها، وزكها يا ربنا أنت خير من زكاها، أنت وليها ومولاها. اللهم أنزل على أهل هذا البلد بركات منك وفضلاً، اللهم أنزل على أهل هذا البلد...</p></div></div>
   </article>
 <div class="prevnext"><a class="prev" href="jOtvhpuTF3M.html"><span>السابق</span><b>امرأة وثنية تقول للنصراني : دين المسلمين أفضل من دينكم لأن فيه خمس صلوات</b></a><a class="next" href="vq6QS8R4nEM.html"><span>التالي</span><b>استقبال قرى القبيلة الصحراوية الكريمة..</b></a></div><div class="srclink">المقطع الأصلي على يوتيوب: <a href="https://www.youtube.com/watch?v=frG7Sg6ZOQg" target="_blank" rel="noopener">frG7Sg6ZOQg</a></div></main>

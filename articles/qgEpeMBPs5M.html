@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -122,9 +122,15 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
     <a class="watchlink" href="https://www.youtube.com/watch?v=qgEpeMBPs5M" target="_blank" rel="noopener">اضغط هنا لمشاهدة الفيديو الأصلي</a>
     <div id="content">
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span><span class="spkbadge sp-ot">السائل</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
-<p>القلب الوثني لا يتصور عبادة إله لا يراه، تمام؟ هذه سيكولوجية الوثني، أنه لا يتصور أن يعبد الله عز وجل أو أن يعبد يعني إلهاً لا يراه. ولذلك حتى أتباع الأنبياء، قوم موسى، ماذا قالوا لربهم؟ <div class="ayah"><span class="atext">﴿ وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْكُمُ ٱلصَّٰعِقَةُ وَأَنتُمْ تَنظُرُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٥٥]</span></div>. وهؤلاء هم بنو إسرائيل الذين نزل الذين كان فيهم النبوة، ليس المصريين المشركين الوثنيين الفراعنة، لا.</p>
-<p>هذا ما جرى لموسى عليه السلام لما انطلق ببني إسرائيل وذهب إلى بيت المقدس واستقر هناك، <div class="ayah"><span class="atext">﴿ وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتَوْا۟ عَلَىٰ قَوْمٍۢ يَعْكُفُونَ عَلَىٰٓ أَصْنَامٍۢ لَّهُمْ ۚ قَالُوا۟ يَٰمُوسَى ٱجْعَل لَّنَآ إِلَٰهًۭا كَمَا لَهُمْ ءَالِهَةٌۭ ۚ قَالَ إِنَّكُمْ قَوْمٌۭ تَجْهَلُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ١٣٨]</span></div>. تخيل، وهم هؤلاء هم المسلمون الذين يعرفون الأنبياء، الذين كانت فيهم النبوة، ومع ذلك يعني أصابتهم الفتنة لما وجدوا قوماً يعكفون على أصنام لهم مرئي، محسوس، مجسم، مادي.</p>
-<p>هذا نجاسة في النفس، لا يستطيع أن يعبد الله لا يراه، ولذلك قال النبي صلى الله عليه وسلم <div class="hadith"><span class="htext">اعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك</span><span class="href">[صحيح البخاري]</span></div>. والعجيب أيضاً أن النبي صلى الله عليه وسلم يوم فتح مكة أسلم كثير من الناس في هذا اليوم العظيم، وانطلقوا بعد فتح مكة إلى الذهاب إلى هوازن كما تعرف، وإلى الطائف وإلى ثقيف وهذه المناطق التي ما المجاورة لمكة.</p>
+<p>القلب الوثني لا يتصور عبادة إله لا يراه، تمام؟ هذه سيكولوجية الوثني، أنه لا يتصور أن يعبد الله عز وجل أو أن يعبد يعني إلهاً لا يراه. ولذلك حتى أتباع الأنبياء، قوم موسى، ماذا قالوا لربهم؟</p>
+<div class="ayah"><span class="atext">﴿ وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْكُمُ ٱلصَّٰعِقَةُ وَأَنتُمْ تَنظُرُونَ ﴾</span><span class="aref">[البَقَرَةِ: ٥٥]</span></div>
+<p>. وهؤلاء هم بنو إسرائيل الذين نزل الذين كان فيهم النبوة، ليس المصريين المشركين الوثنيين الفراعنة، لا.</p>
+<p>هذا ما جرى لموسى عليه السلام لما انطلق ببني إسرائيل وذهب إلى بيت المقدس واستقر هناك،</p>
+<div class="ayah"><span class="atext">﴿ وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتَوْا۟ عَلَىٰ قَوْمٍۢ يَعْكُفُونَ عَلَىٰٓ أَصْنَامٍۢ لَّهُمْ ۚ قَالُوا۟ يَٰمُوسَى ٱجْعَل لَّنَآ إِلَٰهًۭا كَمَا لَهُمْ ءَالِهَةٌۭ ۚ قَالَ إِنَّكُمْ قَوْمٌۭ تَجْهَلُونَ ﴾</span><span class="aref">[الأَعۡرَافِ: ١٣٨]</span></div>
+<p>. تخيل، وهم هؤلاء هم المسلمون الذين يعرفون الأنبياء، الذين كانت فيهم النبوة، ومع ذلك يعني أصابتهم الفتنة لما وجدوا قوماً يعكفون على أصنام لهم مرئي، محسوس، مجسم، مادي.</p>
+<p>هذا نجاسة في النفس، لا يستطيع أن يعبد الله لا يراه، ولذلك قال النبي صلى الله عليه وسلم</p>
+<div class="hadith"><span class="htext">اعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك</span><span class="href">[صحيح البخاري]</span></div>
+<p>. والعجيب أيضاً أن النبي صلى الله عليه وسلم يوم فتح مكة أسلم كثير من الناس في هذا اليوم العظيم، وانطلقوا بعد فتح مكة إلى الذهاب إلى هوازن كما تعرف، وإلى الطائف وإلى ثقيف وهذه المناطق التي ما المجاورة لمكة.</p>
 <div class="spkline"><span class="spkbadge sp-ot">السائل</span></div>
 <p>آه بالضبط.</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
@@ -138,13 +144,16 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>ألبس عليهم دينهم.</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>ولذلك كفار قريش لماذا حاربوا نبينا صلى الله عليه وسلم؟ لأنهم يعتقدون أن ما هم عليه هو آثار إبراهيم عليه السلام، وهو الميراث الذي ورثوه من إبراهيم، ولكنهم خلطوه بالوثنية، لما جاءهم الشيطان فبنوا ووضعوا هذه الثلاثمائة وستين صنماً بجانب الكعبة وكانت تعبد بجانب الكعبة. هذه صورة إذا تأملها المرء يعني يفجع من هول ما فعل الشيطان ببني آدم.</p>
-<p>حتى قال النبي صلى الله عليه وسلم في حديث عياض بن حمار المجاشعي في صحيح مسلم <div class="hadith"><span class="htext">إن الله نظر إلى أهل الأرض فمقتهم عربهم وعجمهم إلا بقايا من أهل الكتاب</span><span class="href">[صحيح مسلم]</span></div>. قبل مجيء النبي محمد صلى الله عليه وسلم كانت الأرض مظلمة، امتلأت بالشياطين، امتلأت بالأصنام، لم يكن هناك مسلمون سوى قلة قليلة من أتباع الأنبياء.</p>
+<p>حتى قال النبي صلى الله عليه وسلم في حديث عياض بن حمار المجاشعي في صحيح مسلم</p>
+<div class="hadith"><span class="htext">إن الله نظر إلى أهل الأرض فمقتهم عربهم وعجمهم إلا بقايا من أهل الكتاب</span><span class="href">[صحيح مسلم]</span></div>
+<p>. قبل مجيء النبي محمد صلى الله عليه وسلم كانت الأرض مظلمة، امتلأت بالشياطين، امتلأت بالأصنام، لم يكن هناك مسلمون سوى قلة قليلة من أتباع الأنبياء.</p>
 <div class="spkline"><span class="spkbadge sp-ot">السائل</span></div>
 <p>بعض الحنفاء.</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>فيأتي النبي صلى الله عليه وسلم ويضيء الدنيا صلى الله عليه وسلم، ومن تدبر هذا المعنى ازداد تعظيمه لرسولنا صلى الله عليه وسلم.</p>
 <div class="spkline"><span class="spkbadge sp-ot">السائل</span></div>
-<p>لذلك وصف الله <div class="quote">«لتخرجهم من الظلمات إلى النور»</div>.</p>
+<p>لذلك وصف الله</p>
+<div class="quote">«لتخرجهم من الظلمات إلى النور»</div>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>المسلمون لا يدققون في هذه الصورة، كيف كانت الدنيا، وكيف كانت الفلسفات، وكيف كانت العلوم التي بين أيدي الناس، وكيف كانت تصورات الناس عن الكون والإله قبل مجيء نبينا صلى الله عليه وسلم، ثم يأتي هذا الرجل صلى الله عليه وسلم ويبدد تلك الظلمات، ويملأ الأرض نوراً وهدى وتوحيداً، وتكف الشياطين عن استراق السمع. كل هذه المعاني العظيمة إذا تأملها المسلم ازداد تعظيمه لنبينا صلى الله عليه وسلم.</p>
 <p>ومن رحمة الله عز وجل أن دينه ما زال باقياً صلى الله عليه وسلم، وأن أتباعه ما زالوا باقين يدعون الناس إلى الهدى والتوحيد، وستظل أمة موجودة إلى أن يقيم الله عز وجل القيامة، قائمين بالحق والقسط، يدعون الناس إلى الهدى. فهذا معنى عظيم جداً أدعو المسلمين إلى أن يتدبروه ليعلموا عظمة ما هم فيه من الهدى والتوحيد والوحي الذي بين أيديهم لم يحرف.</p></div></div>

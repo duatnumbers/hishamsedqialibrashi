@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -123,7 +123,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
     <div id="content">
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span></div><div class="abody"><p>الحمد لله والصلاة والسلام على رسول الله صلى الله عليه وآله وسلم.</p>
 <p>قال الله عز وجل حاکيا قول المشركين:</p>
-<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>
 <p>هذه الآية العظيمة فيها سر عظيم جدا في كشف خبايا النفس الوثنية.</p>
 <p>كيف يفكر الوثني؟</p>
 <p>كيف ينظر إلى العالم؟</p>
@@ -135,7 +135,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>وما هو التسويغ العقلي الذي يسوغه لنفسه ليتخذ مع الله عز وجل ندا؟</p>
 <p>أمثال هؤلاء الناس أيها الإخوة ليسوا قليلين في العالم كما سبق ذكره، قرابة من نصف العالم هم يتخذون مع الله عز وجل وسائط ويتخذون مع الله عز وجل أصناما وأوثانا.</p>
 <p>فهذه الآية العظيمة هي تكشف الستار لنا عن أحد هذه المكامن المدفونة في النفس الوثنية:</p>
-<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>
 <p>لا شيء عجاب.</p>
 <p>ما هو العجاب في ذهن وفي فلسفة وفي ثقافة وفي سيكولوجية هذا الوثني؟</p>
 <p>العجاب أن تعبد إلها واحدا.</p>
@@ -144,11 +144,11 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>لأن العجاب صيغة مبالغة كما تعرفون بل هو أمر تجاوز العجاب إلى ما هو أكثر دهشة وإلى ما هو أكثر استبعاداً في العقل.</p>
 <p>إن هذا لشيء عجاب.</p>
 <p>مع أن الله عز وجل حكى عن زوجة إبراهيم عليه السلام لما قالت:</p>
-<div class="ayah"><span class="atext">﴿ أألد أنا وأعجوز وهذا بعلي شيخا إن هذا لشيء عجيب [آية: هود: 72] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أألد أنا وأعجوز وهذا بعلي شيخا إن هذا لشيء عجيب [آية: هود: 72] ﴾</span></div>
 <p>حتى هي لم تقل عجاب.</p>
 <p>وفي قول المشركين الآخرين في سورة ق:</p>
 <p>حكى الله عز وجل عنهم قولهم:</p>
-<div class="ayah"><span class="atext">﴿ بل عجبوا أن جاءهم منذر منهم فقال الكافرون إن هذا لشيء عجيب [آية: ق: 2] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ بل عجبوا أن جاءهم منذر منهم فقال الكافرون إن هذا لشيء عجيب [آية: ق: 2] ﴾</span></div>
 <p>في أن يرسل الله عز وجل لهم رسولا منهم هذا أمر عجيب.</p>
 <p>لكن أن يكون الإله واحدا هذا أكثر عجبا من أن يكون الرسول واحدا منهم.</p>
 <p>فالنفس الوثنية أيها الإخوة قائمة على قياس الله عز وجل أو قياس الغائب على الشاهد.</p>
@@ -167,7 +167,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>فهذه مشكلة عظمى في النفس الوثنية وهي أنهم يقيسون الله عز وجل على خلقه وعلى ملوك العالم المرئيين المشاهدين.</p>
 <p>فهذه الحالة الحالة الوثنية أو العقل الوثني لا يستوعب التوحيد لا يستوعب الكمال.</p>
 <p>لا يناقش في أدلة التوحيد بل يناقش في غرابته.</p>
-<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>
 <p>طيب المفترض أن تناقشوا التوحيد تناقشوا أدلة التوحيد لا أن تتعجبوا.</p>
 <p>فكأنهم قفزوا من مجرد الرد على الحجة إلى التعجب.</p>
 <p>وكأن التعجب هو آلة الرد.</p>
@@ -181,7 +181,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>هذا ظن باطل كما تعرفون.</p>
 <p>وهذا سوء ظن بالله عز وجل.</p>
 <p>كما قال سبحانه وتعالى:</p>
-<div class="ayah"><span class="atext">﴿ يظنون بالله غير الحق ظن الجاهلية [آية: آل عمران: 154] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ يظنون بالله غير الحق ظن الجاهلية [آية: آل عمران: 154] ﴾</span></div>
 <p>فهؤلاء يعتقدون ويظنون بالله سبحانه وتعالى أنه وحده لا يكفيهم.</p>
 <p>أنه وحده لا يستطيع أن يقوم بكل المهام التي تحتاجها النفس البشرية.</p>
 <p>فلذلك تجد عند الوثني تجد إلها للمرض تجد إلها للزرع تجد إلها للسفر وهكذا.</p>
@@ -189,7 +189,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>فالوثني أيضا يستوحش من التوحيد.</p>
 <p>ليس كأهل الإيمان والتوحيد الذين يأنئسون بالله عز وجل.</p>
 <p>بل هو يستوحش حتى قال الله سبحانه وتعالى:</p>
-<div class="ayah"><span class="atext">﴿ وإذا ذكر الله وحده اشمئزت قلوب الذين لا يؤمنون بالآخرة وإذا ذكر الذين من دونه إذا هم يستبشرون [آية: الزمر: 45] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ وإذا ذكر الله وحده اشمئزت قلوب الذين لا يؤمنون بالآخرة وإذا ذكر الذين من دونه إذا هم يستبشرون [آية: الزمر: 45] ﴾</span></div>
 <p>فالعقل الوثني مستبعد للتوحيد بفطرته التي انتكسست.</p>
 <p>فحصل لهذه النفس استلاب كامل للفطرة.</p>
 <p>فطرة مستلبة من غيرها.</p>
@@ -197,10 +197,10 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>وصار يتعجب من الأمر الفطري الذي غرسه الله عز وجل في نفسه.</p>
 <p>بعد أن تلاشت الفطرة وبدلها الشيطان في نفسه.</p>
 <p>وفي الحديث:</p>
-<div class="hadith"><span class="htext">إني خلقت عبادي حنفاء كلهم فاجتالتهم الشياطين عن دينهم [حديث: رواه مسلم]</span></div>.
+<div class="hadith"><span class="htext">إني خلقت عبادي حنفاء كلهم فاجتالتهم الشياطين عن دينهم [حديث: رواه مسلم]</span></div>
 <p>فهذه صوبة عظيمة جدا مما فعله الشيطان في النفس البشرية وفي فطرتها.</p>
 <p>بدلها تبديلا كاملا حتى صار طرف التوحيد منقصة ومثار عجب.</p>
-<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>
 <p>من هذه الآية أيضا تلمح ملَمحا آخر من من ملامح النفسية الوثنية.</p>
 <p>أنها نفسية غارقة في أوحال الوسائط.</p>
 <p>الوثني لديه عدة وسائط وشفعاء بظنه يشفعون له عند الله يتوسطون له عند الله ما نعبدهم إلا ليقربونا إلى الله.</p>
@@ -210,7 +210,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>هو الذي لا ينبغي الخروج عنه.</p>
 <p>لذلك كثيرا ما حذر الله عز وجل من اتباع الأباء.</p>
 <p>وكان اتباع الأباء أحد الصوارف عن الحق.</p>
-<div class="ayah"><span class="atext">﴿ إنا وجدنا آباءنا على أمة وإنا على آثارهم مقتدون [آية: الزخرف: 22] [آية: الزخرف: 23] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ إنا وجدنا آباءنا على أمة وإنا على آثارهم مقتدون [آية: الزخرف: 22] [آية: الزخرف: 23] ﴾</span></div>
 <p>وإنا على آثارهم مهتدون.</p>
 <p>فهو لا يرغب أو لا يستطيع أن يخرج من هذا التقليد الأعمى إلى أن يفكر.</p>
 <p>قل هل أعظكم بواحدة أن تقوموا لله مثنى وفرادى ثم تتفكروا.</p>
@@ -220,7 +220,7 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>فهي ربقة استحكمت عقلهم.</p>
 <p>فلا يستطيع الانخلاع منها إلا أن يشاء ربى شيئا سبحانه وتعالى.</p>
 <p>فمرة أخرى تامل قوله سبحانه وتعالى:</p>
-<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>.
+<div class="ayah"><span class="atext">﴿ أجعل الآلهة إلها واحدا إن هذا لشيء عجاب [آية: ص: 5] ﴾</span></div>
 <p>حينما ترى بعض النفوس أن التوحيد أمر عجيب فلك أن تتخيل ما الذي بداخل هذه النفس من التصورات الثقافات كيف يرى العالم كيف يرى الأنبياء؟</p>
 <p>كيف يرى آلهته؟</p>
 <p>كيف يستملح ويستلذ بالشرك؟</p>

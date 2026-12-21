@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -125,12 +125,21 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <p>مجموعة، كيف نبدأ؟ أو كأنه يسأل ما هو المنهج المناسب في بداية الدعوة الذين ترسخ في نفسه يعني معتقدات الأرواح والأشياء وعبادة الكائنات الغبية، يعني كيف بداية دعوة معهم وكيف يكون تدرج في الدعوة يعني لو نتعمق مع الدعوة معهم يعني، بارك الله فيك.</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>طبعًا أنت هنا تتحدث عن البوذية الشعبوية وليس البوذية الفلسفية، البوذية الشعبوية التعلق بالجن والأصنام والشياطين وهذه الأشياء. كيف نتعامل مع هذه العقلية؟ تثبت لهم ما أثبته الأنبياء لأقوامهم لما خوفوه بأصنامهم. أنت تأتي بهذا الرجل إذا كنت تخاطبه، هذا سان فرا فوم، أنت تعتقد أنه يضر وينفع ويأتي بالخير ويدفع الشر، طيب تعال نكسره وننظر.</p>
-<p>وهذا هو منطق الكفار الذي قالوه لهود عليه السلام <div class="quote">«إِن نَّقُولُ إِلَّا اعْتَرَاكَ بَعْضُ آلِهَتِنَا بِسُوءٍ ۗ قَالَ إِنِّي أُشْهِدُ اللَّهَ وَاشْهَدُوا أَنِّي بَرِيءٌ مِّمَّا تُشْرِكُونَ مِن دُونِهِ ۖ فَكِيدُونِي جَمِيعًا ثُمَّ لَا تُنظِرُونِ»</div>، فالكفار خوفوا هودًا بسان فرا فوم، فلا تظن أنك بعيد عن حياة الأنبياء، أنت تعيش البيئة التي كان يعيش فيها الأنبياء.</p>
+<p>وهذا هو منطق الكفار الذي قالوه لهود عليه السلام</p>
+<div class="quote">«إِن نَّقُولُ إِلَّا اعْتَرَاكَ بَعْضُ آلِهَتِنَا بِسُوءٍ ۗ قَالَ إِنِّي أُشْهِدُ اللَّهَ وَاشْهَدُوا أَنِّي بَرِيءٌ مِّمَّا تُشْرِكُونَ مِن دُونِهِ ۖ فَكِيدُونِي جَمِيعًا ثُمَّ لَا تُنظِرُونِ»</div>
+<p>، فالكفار خوفوا هودًا بسان فرا فوم، فلا تظن أنك بعيد عن حياة الأنبياء، أنت تعيش البيئة التي كان يعيش فيها الأنبياء.</p>
 <p>كل بيت فيه جن وشياطين يعبد، والناس يخافون منها ويهابونها ويقدمون لها الأطعمة مثلما كانت قريش تفعل، الكعبة كان فيها 360 صنماً، لم يكن في قريش اللات والعزى ومناة فقط، الكعبة كان فيها 360 صنماً بجانب الكعبة، كل صنم كان يقدم له طعام مثل سان فرا فوم، فالبيئة هي هي.</p>
-<p>والكفار أيضاً قالوا لإبراهيم عليه السلام الآية التي ذكرناها منذ قليل لما خوفوه بآلهتهم، قال <div class="ayah"><span class="atext">﴿ وَكَيْفَ أَخَافُ مَآ أَشْرَكْتُمْ وَلَا تَخَافُونَ أَنَّكُمْ أَشْرَكْتُم بِٱللَّهِ مَا لَمْ يُنَزِّلْ بِهِۦ عَلَيْكُمْ سُلْطَٰنًۭا ۚ فَأَىُّ ٱلْفَرِيقَيْنِ أَحَقُّ بِٱلْأَمْنِ ۖ إِن كُنتُمْ تَعْلَمُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨١]</span></div>، فالبوذية الشعبوية يبدأ معها في بطلان النفع والضر لسان فرا فوم.</p>
+<p>والكفار أيضاً قالوا لإبراهيم عليه السلام الآية التي ذكرناها منذ قليل لما خوفوه بآلهتهم، قال</p>
+<div class="ayah"><span class="atext">﴿ وَكَيْفَ أَخَافُ مَآ أَشْرَكْتُمْ وَلَا تَخَافُونَ أَنَّكُمْ أَشْرَكْتُم بِٱللَّهِ مَا لَمْ يُنَزِّلْ بِهِۦ عَلَيْكُمْ سُلْطَٰنًۭا ۚ فَأَىُّ ٱلْفَرِيقَيْنِ أَحَقُّ بِٱلْأَمْنِ ۖ إِن كُنتُمْ تَعْلَمُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨١]</span></div>
+<p>، فالبوذية الشعبوية يبدأ معها في بطلان النفع والضر لسان فرا فوم.</p>
 <p>وأغلب جدال الأنبياء كان في نفي النفع والضر عن الأصنام والأوثان، فالأصنام والأوثان يسكنها جن وشياطين كما في بيوت سان فرا فوم، جن وشياطين ولها أسماء معروفة، هذه الأصنام بذاتها لا تنفع ولا تضر، ولكن الشيطان الذي وراءها هو الذي قد يضر الناس.</p>
-<p>ولذلك إبراهيم لا شك أنه كان عالماً بهذه النقطة وقال <div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div>، فلعل الجن فعلاً يصيب المسلم فيفتن الكافر ويقول ها المسلم قد أصابه الضر، إذاً ما نحن عليه من الأصنام هو الحق.</p>
-<p>فلذلك استثنى إبراهيم وقال <div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div>، فدعوتك للبوذية الشعبوية التي تعبد الجن والشياطين هو في إبطال نفعها وضرها، وبيان أنها جن تعبد وأنها شياطين، كيف ذلك؟ وما الدليل؟ إبراهيم عليه السلام، أبوه كان يعبد سان فرا فوم، فماذا قال إبراهيم؟ قال <div class="quote">«يَا أَبَتِ لَا تَعْبُدِ الشَّيْطَانَ»</div>.</p>
+<p>ولذلك إبراهيم لا شك أنه كان عالماً بهذه النقطة وقال</p>
+<div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div>
+<p>، فلعل الجن فعلاً يصيب المسلم فيفتن الكافر ويقول ها المسلم قد أصابه الضر، إذاً ما نحن عليه من الأصنام هو الحق.</p>
+<p>فلذلك استثنى إبراهيم وقال</p>
+<div class="ayah"><span class="atext">﴿ وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًۭٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ ﴾</span><span class="aref">[الأَنۡعَامِ: ٨٠]</span></div>
+<p>، فدعوتك للبوذية الشعبوية التي تعبد الجن والشياطين هو في إبطال نفعها وضرها، وبيان أنها جن تعبد وأنها شياطين، كيف ذلك؟ وما الدليل؟ إبراهيم عليه السلام، أبوه كان يعبد سان فرا فوم، فماذا قال إبراهيم؟ قال</p>
+<div class="quote">«يَا أَبَتِ لَا تَعْبُدِ الشَّيْطَانَ»</div>
 <p>فسمى إبراهيم هذه الأصنام السان فرا فوم سماها شياطين، فأنت أيضاً تقول له هذه شياطين وجن تلعب بك وتتلاعب بك، وهي لا تحفظ البيت ولا تحفظ الفندق ولا تحفظ شيء، هذا فندق مسلم هل فيه سان فرا فوم؟ من الذي يحفظه؟ دليل عقلي، هذه هذا بيت مسلم هل فيه سان فرا فوم؟ من الذي يحفظه؟ الله الذي يحفظ كل شيء.</p>
 <p>هذا من خواطر الشياطين ومن الجن التي تتلاعب بك، فتبين له ما هي الجن، ما هي الملائكة، تبين له النفع والضر، تبين له بطلان نفعها وضرها، تبين لها أنها مخلوقات تتلاعب بك لما أشركتها بالله عز وجل، هذا هو التشابك مع البوذي الشعبوي الذي يعبد أصناماً وأوثاناً، مفهوم هذا؟</p>
 <p>فأيضاً أقول لك دائماً لا تخرج عن الوحي وطريقة الأنبياء في الدعوة، سيطول بك الطريق ولن تصل، الذين يجدون طرقاً طويلة لمناظرة الكفار والمشركين بعيداً عن طرق الأنبياء يصلون متأخرين هذا إن وصلوا. عندك أنبياء كانوا في واقع مثل واقعك وبيئة مثل بيئتك، كيف بدأوا بالدعوة في بيئتهم؟</p>

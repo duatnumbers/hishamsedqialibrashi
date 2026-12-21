@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/fonts.css?v=v7">
 <link rel="stylesheet" href="../assets/style.css?v=v7">
 <script>window.SITE_BASE="../";</script>
@@ -54,21 +54,21 @@ body{background:
 .sp-ml{background:linear-gradient(135deg,#6d4fa8,#8a6bd1)}
 .sp-lc{background:linear-gradient(135deg,#1f6feb,#4f93ff)}
 .spkline{margin:22px 0 6px;display:flex}
-.ayah{position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
-.ayah .atext{display:block;color:var(--ayah);font-weight:700}
+.ayah{max-width:100%;overflow-wrap:break-word;position:relative;background:linear-gradient(180deg,var(--ayah-bg),color-mix(in srgb,var(--ayah-bg) 60%,var(--card)));border:1px solid color-mix(in srgb,var(--brand) 25%,var(--line));border-radius:18px;padding:16px 18px 12px;margin:16px 0;font-family:Amiri,serif;font-size:1.16em;line-height:2.1;text-align:center}
+.ayah .atext{display:block;color:var(--ayah);font-weight:700;font-family:"Amiri Quran",Amiri,serif;font-size:1.05em;line-height:2.35}
 .ayah .aref{display:inline-block;margin-top:8px;font-size:.72em;color:#fff;background:color-mix(in srgb,var(--brand) 85%,#000);border-radius:999px;padding:2px 12px;font-family:"Noto Kufi Arabic",sans-serif}
 .hadith{background:linear-gradient(180deg,var(--hadith-bg),color-mix(in srgb,var(--hadith-bg) 65%,var(--card)));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line));border-radius:18px;padding:14px 18px;margin:16px 0;line-height:2}
 .hadith .href{display:inline-block;margin-top:6px;font-size:.75em;color:#7a5c1e;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:999px;padding:2px 10px}
 .quote{background:color-mix(in srgb,var(--card) 70%,var(--bg));border-inline-start:4px solid color-mix(in srgb,var(--muted) 45%,transparent);border-radius:12px;padding:10px 14px;margin:12px 0;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
 .videobox{position:relative;width:100%;aspect-ratio:16/9;background:#0b0f12;border-radius:20px;overflow:hidden;margin:16px 0;box-shadow:0 22px 50px -24px rgba(0,0,0,.6)}
-.watchlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
+.watchlink{max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:11px 18px;border-radius:999px;margin:6px 0 18px;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--brand) 70%,transparent)}
 .watchlink:hover{text-decoration:none;filter:brightness(1.06)}
 .abody{font-size:calc(var(--reading) + 1px)}
 .abody p{margin:0 0 14px}
 html[data-theme=dark] .arthead{background:linear-gradient(135deg,#1b2a26,#181d24)}
 html[data-theme=dark] .ayah .aref{background:#0f766e}
 html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25)}
-@media(max-width:640px){.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
+@media(max-width:640px){.ayah{padding:12px 12px 10px;margin:12px 0;border-radius:14px}.ayah .atext{font-size:1em;line-height:2.1}.hero{padding:26px 14px 22px;border-radius:20px}.stats{gap:8px}.stat{min-width:44%;padding:8px 10px}.watchlink{width:100%;justify-content:center}.arthead{padding:14px}}
 
 .vfacade{position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;background-repeat:no-repeat}
 .vfacade .play{width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);transition:transform .15s}
@@ -124,9 +124,90 @@ html[data-theme=dark] .hadith .href{color:#f0d9a0;background:rgba(176,131,38,.25
 <div class="spkrow"><span style="font-size:14px;color:var(--muted)">المتحدثون في هذا المقطع:</span><span class="spkbadge sp-sh">الشيخ هشام صدقي</span><span class="spkbadge sp-ot">سائل</span></div><div class="abody"><div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
 <p>كوق كوقيمو جيفون [غير مسموع] كوقيمو جيفل تدديغات سابو أجيبي قده مصرا فواليدو جيبو جيرجيجي وناثيكي فواليد يطكيك</p>
 <div class="spkline"><span class="spkbadge sp-ot">سائل</span></div>
-<div class="hadith"><span class="htext">هَذِهِ العَمَامَة</span></div> لَكْ <div class="hadith"><span class="htext">العَمَامَةْ</span></div> صَايِفُدُونَنِي عَمَامَة <div class="hadith"><span class="htext">عَمَامَةُ شَرَفْ</span></div> اَللَّهُ أَكْبَرُ <div class="hadith"><span class="htext">شَرَفْ أَنَّكُم أَاخْرَجْتُمُونَا</span></div> مِنْ الظُّلُمَاتِ إلَى النُّورْ <div class="hadith"><span class="htext">تَرَكْتُمُ الأَولَادَ وَالْأَزْوَاجَ وَالْأَمْوَالَ وَ</span></div> يَعْنِي <div class="hadith"><span class="htext">فِرَاشَ النَّائِمِ وَ الْمَاءَ الْبَارِدَ</span></div> الطَّيِّبْ جِئْتُم إلَى <div class="hadith"><span class="htext">نُقَصِّرُونَ فِي حُقُوقِنَا</span></div> هُنَا فِي مَكَانٍ خَشِنٍ جِدّاً جِدّاً وَقَاسِي هُنَا صَحْرَاءَ قَاتِلَةٌ هُنَا <div class="hadith"><span class="htext">لِكَيْ تُخْرِجُوا القَبِيلَةَ مِنْ الظُّلُمَاتِ إلَى النُّورْ</span></div> مِنْ الضَّلَالَةِ إلَى الهِدَايَةِ <div class="hadith"><span class="htext">نَسْأَلُ اللَّهَ ذَلِكَ آمِينَ</span></div> مِنْ خَوَالِيبِ الشَّيْطَانِ <div class="hadith"><span class="htext">إلَى</span></div> نِعَمِ نِعَمِ اللَّهْ <div class="hadith"><span class="htext">القَبِيلَةُ كُلُّهَا</span></div> اتَّفَقَتْ <div class="hadith"><span class="htext">لِحُكَّامِهَا وَمَلِكِهَا</span></div> اِتَّفَقَتْ أَنْ تُعَمِّمُوكُم <div class="hadith"><span class="htext">إِمَامَةَ القَبِيلَةْ</span></div> إِمَامَةَ القَبِيلَةِ إِمَامَةُ الشَّرَفْ <div class="hadith"><span class="htext">شَرَفٌ لِي شَرَفْ</span></div> أُخْبِرُهُمْ أَنِّي شَاكِرٌ لَهُمْ هَذَا الشُّعُورْ <div class="hadith"><span class="htext">اَللَّهُ أَكْبَرُ</span></div> وَ يَعْنِي مَمْنُونٌ بِهَذِهِ الهَدِيَّةْ ۞
+<div class="hadith"><span class="htext">هَذِهِ العَمَامَة</span></div>
+<p>لَكْ</p>
+<div class="hadith"><span class="htext">العَمَامَةْ</span></div>
+<p>صَايِفُدُونَنِي عَمَامَة</p>
+<div class="hadith"><span class="htext">عَمَامَةُ شَرَفْ</span></div>
+<p>اَللَّهُ أَكْبَرُ</p>
+<div class="hadith"><span class="htext">شَرَفْ أَنَّكُم أَاخْرَجْتُمُونَا</span></div>
+<p>مِنْ الظُّلُمَاتِ إلَى النُّورْ</p>
+<div class="hadith"><span class="htext">تَرَكْتُمُ الأَولَادَ وَالْأَزْوَاجَ وَالْأَمْوَالَ وَ</span></div>
+<p>يَعْنِي</p>
+<div class="hadith"><span class="htext">فِرَاشَ النَّائِمِ وَ الْمَاءَ الْبَارِدَ</span></div>
+<p>الطَّيِّبْ جِئْتُم إلَى</p>
+<div class="hadith"><span class="htext">نُقَصِّرُونَ فِي حُقُوقِنَا</span></div>
+<p>هُنَا فِي مَكَانٍ خَشِنٍ جِدّاً جِدّاً وَقَاسِي هُنَا صَحْرَاءَ قَاتِلَةٌ هُنَا</p>
+<div class="hadith"><span class="htext">لِكَيْ تُخْرِجُوا القَبِيلَةَ مِنْ الظُّلُمَاتِ إلَى النُّورْ</span></div>
+<p>مِنْ الضَّلَالَةِ إلَى الهِدَايَةِ</p>
+<div class="hadith"><span class="htext">نَسْأَلُ اللَّهَ ذَلِكَ آمِينَ</span></div>
+<p>مِنْ خَوَالِيبِ الشَّيْطَانِ</p>
+<div class="hadith"><span class="htext">إلَى</span></div>
+<p>نِعَمِ نِعَمِ اللَّهْ</p>
+<div class="hadith"><span class="htext">القَبِيلَةُ كُلُّهَا</span></div>
+<p>اتَّفَقَتْ</p>
+<div class="hadith"><span class="htext">لِحُكَّامِهَا وَمَلِكِهَا</span></div>
+<p>اِتَّفَقَتْ أَنْ تُعَمِّمُوكُم</p>
+<div class="hadith"><span class="htext">إِمَامَةَ القَبِيلَةْ</span></div>
+<p>إِمَامَةَ القَبِيلَةِ إِمَامَةُ الشَّرَفْ</p>
+<div class="hadith"><span class="htext">شَرَفٌ لِي شَرَفْ</span></div>
+<p>أُخْبِرُهُمْ أَنِّي شَاكِرٌ لَهُمْ هَذَا الشُّعُورْ</p>
+<div class="hadith"><span class="htext">اَللَّهُ أَكْبَرُ</span></div>
+<p>وَ يَعْنِي مَمْنُونٌ بِهَذِهِ الهَدِيَّةْ</p>
 <div class="spkline"><span class="spkbadge sp-sh">الشيخ</span></div>
-<p>[غير مسموع] البسها طيب طيب لا أرد لكم طلبا القَبِيلَةَ <div class="hadith"><span class="htext">بِرِضَا حُكَّامِهَا</span></div> وَرُؤُوسِي المَلِكْ وَبِمَلِكِ ذَاتِهِ <div class="hadith"><span class="htext">أَشْرَفُ وَأَكْرَمُ الدُّكْتُورُ حِصَامْ</span></div> اَلْ اَلصِّدِّيقِ الأَبْرَاشِي <div class="hadith"><span class="htext">بِعَمَامَةِ</span></div> التَّكْرِيمِ وَالشَّرَفِ <div class="hadith"><span class="htext">يَعْنِي</span></div> أَنَّهُ أَخْرَجَهُمْ مِنْ الظُّلُمَاتِ إلَى النُّورْ <div class="hadith"><span class="htext">وَهَدَاهُمْ إلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى</span></div> لِأَوَّلِ مَرَّةٍ يَجِدُ مَنْ يَأْتِيهِمْ <div class="hadith"><span class="htext">وَيَدْعُوهُمْ إلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى</span></div> المَلِكُ نَفْسُهُ <div class="hadith"><span class="htext">[غير مسموع]</span></div> يَعْنِي <div class="hadith"><span class="htext">يَعُمُّمُهُ بِهَذَا الأَمَا هَذِهِ الإِمَامَةْ</span></div> تَبَارَكَ اللَّهُ مَا شَاءَ اللَّهُ <div class="hadith"><span class="htext">تَبَارَكَ اللَّهُ مَا شَاءَ اللَّهُ</span></div> وُدُّو وُدُّنِي <div class="hadith"><span class="htext">فَوتُو كُلْ دُو نَغِلْ تِي دُو</span></div> أَيُّوهْ تَنْ وَدُّنِي <div class="hadith"><span class="htext">[غير مسموع] فَوتُو كُلْ دُو أَنْغِلْ تِي دُو</span></div> أَيُّوهْ فَوْتُو كُلْ دُو يِفْ <div class="hadith"><span class="htext">أَيُّوهْ طَبِيعِي بَاهْرِنْ يِفْ</span></div> [غير مسموع] وَلْجُورْ بُولْ <div class="hadith"><span class="htext">فَوتُو كُلْ دُو نِسَا</span></div> [غير مسموع] مَا شَاءَ اللَّهُ <div class="hadith"><span class="htext">تَبَارَكَ اللَّهُ تَبَارَكَ اللَّهُ</span></div> الحَمْدُ لِلَّهِ <div class="hadith"><span class="htext">الحَمْدُ لِلَّهِ</span></div> لَكُمْ هَذَا الشُّعُورَ الكَرِيمْ <div class="hadith"><span class="htext">وَشَرَفٌ لِي أَنْ</span></div> أَنْ أُقَلِّدَ عِمَامَتَكُمُ الكَرِيمَةْ <div class="hadith"><span class="htext">اَللَّهُ أَكْبَرُ</span></div> بَارَكَ اللَّهُ فِيكُمْ وَتَرْجِمْ لَهُمْ يَا عَلِي [غير مسموع] <div class="hadith"><span class="htext">طَبْعاً هَذِهِ</span></div> إِمَامَةُ شَرَفٍ وَكَرَمٍ <div class="hadith"><span class="htext">وَ</span></div> بِاتِّفَاقِ القَبِيلَةِ كُلِّهْ <div class="hadith"><span class="htext">القَبِيلَةُ كُلُّهَا اتَّفَقَتْ</span></div> بِ <div class="hadith"><span class="htext">حُكَّامِهَا وَمَلِكِهَا وَمَرْؤُوسِي</span></div> كُلُّهُمْ اتَّفَقُوا أَنْ <div class="hadith"><span class="htext">عَلَى أَنْ يُكْرِمُوكُمْ</span></div> بِهَذِهِ <div class="hadith"><span class="htext">الإِمَامَةْ</span></div> بَعْدَمَا أَكْرَمَكُمُ اللَّهُ <div class="hadith"><span class="htext">بِهِدَايَةِ النَّاسِ</span></div> إلَى هُدَاةِ اللَّهْ <div class="hadith"><span class="htext">سُبْحَانَهُ</span></div> وَيِتِّي سَنِّي اللَّهُ يِغْبِ <div class="hadith"><span class="htext">فُومْ اللَّهُ يِغْبَكُم وَايْ</span></div> وَيِتِّي سَنِّي ۞</p></div></div>
+<p>[غير مسموع] البسها طيب طيب لا أرد لكم طلبا القَبِيلَةَ</p>
+<div class="hadith"><span class="htext">بِرِضَا حُكَّامِهَا</span></div>
+<p>وَرُؤُوسِي المَلِكْ وَبِمَلِكِ ذَاتِهِ</p>
+<div class="hadith"><span class="htext">أَشْرَفُ وَأَكْرَمُ الدُّكْتُورُ حِصَامْ</span></div>
+<p>اَلْ اَلصِّدِّيقِ الأَبْرَاشِي</p>
+<div class="hadith"><span class="htext">بِعَمَامَةِ</span></div>
+<p>التَّكْرِيمِ وَالشَّرَفِ</p>
+<div class="hadith"><span class="htext">يَعْنِي</span></div>
+<p>أَنَّهُ أَخْرَجَهُمْ مِنْ الظُّلُمَاتِ إلَى النُّورْ</p>
+<div class="hadith"><span class="htext">وَهَدَاهُمْ إلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى</span></div>
+<p>لِأَوَّلِ مَرَّةٍ يَجِدُ مَنْ يَأْتِيهِمْ</p>
+<div class="hadith"><span class="htext">وَيَدْعُوهُمْ إلَى اللَّهِ سُبْحَانَهُ وَتَعَالَى</span></div>
+<p>المَلِكُ نَفْسُهُ</p>
+<div class="hadith"><span class="htext">[غير مسموع]</span></div>
+<p>يَعْنِي</p>
+<div class="hadith"><span class="htext">يَعُمُّمُهُ بِهَذَا الأَمَا هَذِهِ الإِمَامَةْ</span></div>
+<p>تَبَارَكَ اللَّهُ مَا شَاءَ اللَّهُ</p>
+<div class="hadith"><span class="htext">تَبَارَكَ اللَّهُ مَا شَاءَ اللَّهُ</span></div>
+<p>وُدُّو وُدُّنِي</p>
+<div class="hadith"><span class="htext">فَوتُو كُلْ دُو نَغِلْ تِي دُو</span></div>
+<p>أَيُّوهْ تَنْ وَدُّنِي</p>
+<div class="hadith"><span class="htext">[غير مسموع] فَوتُو كُلْ دُو أَنْغِلْ تِي دُو</span></div>
+<p>أَيُّوهْ فَوْتُو كُلْ دُو يِفْ</p>
+<div class="hadith"><span class="htext">أَيُّوهْ طَبِيعِي بَاهْرِنْ يِفْ</span></div>
+<p>[غير مسموع] وَلْجُورْ بُولْ</p>
+<div class="hadith"><span class="htext">فَوتُو كُلْ دُو نِسَا</span></div>
+<p>[غير مسموع] مَا شَاءَ اللَّهُ</p>
+<div class="hadith"><span class="htext">تَبَارَكَ اللَّهُ تَبَارَكَ اللَّهُ</span></div>
+<p>الحَمْدُ لِلَّهِ</p>
+<div class="hadith"><span class="htext">الحَمْدُ لِلَّهِ</span></div>
+<p>لَكُمْ هَذَا الشُّعُورَ الكَرِيمْ</p>
+<div class="hadith"><span class="htext">وَشَرَفٌ لِي أَنْ</span></div>
+<p>أَنْ أُقَلِّدَ عِمَامَتَكُمُ الكَرِيمَةْ</p>
+<div class="hadith"><span class="htext">اَللَّهُ أَكْبَرُ</span></div>
+<p>بَارَكَ اللَّهُ فِيكُمْ وَتَرْجِمْ لَهُمْ يَا عَلِي [غير مسموع]</p>
+<div class="hadith"><span class="htext">طَبْعاً هَذِهِ</span></div>
+<p>إِمَامَةُ شَرَفٍ وَكَرَمٍ</p>
+<div class="hadith"><span class="htext">وَ</span></div>
+<p>بِاتِّفَاقِ القَبِيلَةِ كُلِّهْ</p>
+<div class="hadith"><span class="htext">القَبِيلَةُ كُلُّهَا اتَّفَقَتْ</span></div>
+<p>بِ</p>
+<div class="hadith"><span class="htext">حُكَّامِهَا وَمَلِكِهَا وَمَرْؤُوسِي</span></div>
+<p>كُلُّهُمْ اتَّفَقُوا أَنْ</p>
+<div class="hadith"><span class="htext">عَلَى أَنْ يُكْرِمُوكُمْ</span></div>
+<p>بِهَذِهِ</p>
+<div class="hadith"><span class="htext">الإِمَامَةْ</span></div>
+<p>بَعْدَمَا أَكْرَمَكُمُ اللَّهُ</p>
+<div class="hadith"><span class="htext">بِهِدَايَةِ النَّاسِ</span></div>
+<p>إلَى هُدَاةِ اللَّهْ</p>
+<div class="hadith"><span class="htext">سُبْحَانَهُ</span></div>
+<p>وَيِتِّي سَنِّي اللَّهُ يِغْبِ</p>
+<div class="hadith"><span class="htext">فُومْ اللَّهُ يِغْبَكُم وَايْ</span></div>
+<p>وَيِتِّي سَنِّي</p></div></div>
   </article>
 <div class="prevnext"><a class="prev" href="in-q5Rq-2zs.html"><span>السابق</span><b>مجلس تعليم مع أهل القبيلة الصحراوية..</b></a><a class="next" href="Axg05tz5X6U.html"><span>التالي</span><b>إسلام قرية| جمهورية توجو. 1440</b></a></div><div class="srclink">المقطع الأصلي على يوتيوب: <a href="https://www.youtube.com/watch?v=VGlmoKlLkD8" target="_blank" rel="noopener">VGlmoKlLkD8</a></div></main>
 <div class="autobar" id="autobar"><span class="lbl">التقليب التلقائي</span><button class="iconbtn" onclick="toggleAuto()" type="button">إيقاف</button><input id="speed" type="range" min="1" max="10" step="1" aria-label="سرعة التقليب"><span class="lbl">السرعة</span></div><script>

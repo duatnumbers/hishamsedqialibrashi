@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hishamsedqialibrashi.pages.dev/sitemap.xml
